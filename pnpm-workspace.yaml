@@ -91,7 +91,7 @@ catalogs:
     # Codegen plugin kept with the router so they bump together.
     '@tanstack/router-plugin': 1.169.0
   ui:
-    '@heroui/react': 3.2.7
+    '@heroui/react': 3.2.8
     '@heroicons/react': 2.2.0
     '@fontsource/rubik': 5.3.0
     framer-motion: 14.14.0
