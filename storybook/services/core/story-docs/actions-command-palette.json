@@ -1,0 +1,292 @@
+{
+  "components": {
+    "actions-command-palette": {
+      "id": "actions-command-palette",
+      "name": "Component",
+      "path": "../web/src/components/actions/command-palette/CommandPalette.stories.tsx",
+      "import": "import {\n  ArrowLeftStartOnRectangleIcon,\n  ComputerDesktopIcon,\n  HomeIcon,\n  MoonIcon,\n  Squares2X2Icon,\n  SunIcon,\n} from '@heroicons/react/20/solid';\nimport { CommandPalette as Component } from './CommandPalette';",
+      "stories": {
+        "actions-command-palette--default": {
+          "id": "actions-command-palette--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Component\n    isOpen\n    commands={[\n      {\n        id: \"goto-home\",\n        label: \"Go to Home\",\n        description: \"Navigate to the home view\",\n        group: \"Navigation\",\n        keywords: [\"start\", \"index\"],\n        icon: iconEl(<HomeIcon className=\"h-4 w-4\" />),\n        shortcut: { mod: true, shift: true, key: \"h\" },\n        perform: () => console.log(\"goto home\"),\n      },\n      {\n        id: \"goto-dashboard\",\n        label: \"Go to Dashboard\",\n        description: \"Open the dashboard view\",\n        group: \"Navigation\",\n        icon: iconEl(<Squares2X2Icon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"goto dashboard\"),\n      },\n      {\n        id: \"theme-auto\",\n        label: \"Theme: System\",\n        group: \"Appearance\",\n        keywords: [\"auto\", \"system\"],\n        icon: iconEl(<ComputerDesktopIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"theme auto\"),\n      },\n      {\n        id: \"theme-light\",\n        label: \"Theme: Light\",\n        group: \"Appearance\",\n        icon: iconEl(<SunIcon className=\"h-4 w-4\" />),\n        shortcut: { mod: true, alt: true, key: \"l\" },\n        perform: () => console.log(\"theme light\"),\n      },\n      {\n        id: \"theme-dark\",\n        label: \"Theme: Dark\",\n        group: \"Appearance\",\n        icon: iconEl(<MoonIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"theme dark\"),\n      },\n      {\n        id: \"logout\",\n        label: \"Log out\",\n        description: \"End the current session\",\n        group: \"Account\",\n        icon: iconEl(<ArrowLeftStartOnRectangleIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"logout\"),\n      },\n    ]}\n    onClose={() => console.log(\"onClose\")}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": "\n    isOpen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "commands",
+              "text": "\n    commands={[\n      {\n        id: \"goto-home\",\n        label: \"Go to Home\",\n        description: \"Navigate to the home view\",\n        group: \"Navigation\",\n        keywords: [\"start\", \"index\"],\n        icon: iconEl(<HomeIcon className=\"h-4 w-4\" />),\n        shortcut: { mod: true, shift: true, key: \"h\" },\n        perform: () => console.log(\"goto home\"),\n      },\n      {\n        id: \"goto-dashboard\",\n        label: \"Go to Dashboard\",\n        description: \"Open the dashboard view\",\n        group: \"Navigation\",\n        icon: iconEl(<Squares2X2Icon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"goto dashboard\"),\n      },\n      {\n        id: \"theme-auto\",\n        label: \"Theme: System\",\n        group: \"Appearance\",\n        keywords: [\"auto\", \"system\"],\n        icon: iconEl(<ComputerDesktopIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"theme auto\"),\n      },\n      {\n        id: \"theme-light\",\n        label: \"Theme: Light\",\n        group: \"Appearance\",\n        icon: iconEl(<SunIcon className=\"h-4 w-4\" />),\n        shortcut: { mod: true, alt: true, key: \"l\" },\n        perform: () => console.log(\"theme light\"),\n      },\n      {\n        id: \"theme-dark\",\n        label: \"Theme: Dark\",\n        group: \"Appearance\",\n        icon: iconEl(<MoonIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"theme dark\"),\n      },\n      {\n        id: \"logout\",\n        label: \"Log out\",\n        description: \"End the current session\",\n        group: \"Account\",\n        icon: iconEl(<ArrowLeftStartOnRectangleIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"logout\"),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={() => console.log(\"onClose\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "commands",
+                "onClose"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `iconEl` could not be resolved statically."
+        },
+        "actions-command-palette--empty": {
+          "id": "actions-command-palette--empty",
+          "name": "Empty",
+          "snippet": "const Empty = () => (\n  <Component isOpen commands={[]} onClose={() => console.log(\"onClose\")} />\n);",
+          "template": [
+            "const Empty = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": " isOpen",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "commands",
+              "text": " commands={[]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": " onClose={() => console.log(\"onClose\")}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "commands",
+                "onClose"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "actions-command-palette--phone": {
+          "id": "actions-command-palette--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => (\n  <Component\n    isOpen\n    commands={[\n      {\n        id: \"goto-home\",\n        label: \"Go to Home\",\n        description: \"Navigate to the home view\",\n        group: \"Navigation\",\n        keywords: [\"start\", \"index\"],\n        icon: iconEl(<HomeIcon className=\"h-4 w-4\" />),\n        shortcut: { mod: true, shift: true, key: \"h\" },\n        perform: () => console.log(\"goto home\"),\n      },\n      {\n        id: \"goto-dashboard\",\n        label: \"Go to Dashboard\",\n        description: \"Open the dashboard view\",\n        group: \"Navigation\",\n        icon: iconEl(<Squares2X2Icon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"goto dashboard\"),\n      },\n      {\n        id: \"theme-auto\",\n        label: \"Theme: System\",\n        group: \"Appearance\",\n        keywords: [\"auto\", \"system\"],\n        icon: iconEl(<ComputerDesktopIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"theme auto\"),\n      },\n      {\n        id: \"theme-light\",\n        label: \"Theme: Light\",\n        group: \"Appearance\",\n        icon: iconEl(<SunIcon className=\"h-4 w-4\" />),\n        shortcut: { mod: true, alt: true, key: \"l\" },\n        perform: () => console.log(\"theme light\"),\n      },\n      {\n        id: \"theme-dark\",\n        label: \"Theme: Dark\",\n        group: \"Appearance\",\n        icon: iconEl(<MoonIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"theme dark\"),\n      },\n      {\n        id: \"logout\",\n        label: \"Log out\",\n        description: \"End the current session\",\n        group: \"Account\",\n        icon: iconEl(<ArrowLeftStartOnRectangleIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"logout\"),\n      },\n    ]}\n    onClose={() => console.log(\"onClose\")}\n  />\n);",
+          "template": [
+            "const Phone = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": "\n    isOpen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "commands",
+              "text": "\n    commands={[\n      {\n        id: \"goto-home\",\n        label: \"Go to Home\",\n        description: \"Navigate to the home view\",\n        group: \"Navigation\",\n        keywords: [\"start\", \"index\"],\n        icon: iconEl(<HomeIcon className=\"h-4 w-4\" />),\n        shortcut: { mod: true, shift: true, key: \"h\" },\n        perform: () => console.log(\"goto home\"),\n      },\n      {\n        id: \"goto-dashboard\",\n        label: \"Go to Dashboard\",\n        description: \"Open the dashboard view\",\n        group: \"Navigation\",\n        icon: iconEl(<Squares2X2Icon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"goto dashboard\"),\n      },\n      {\n        id: \"theme-auto\",\n        label: \"Theme: System\",\n        group: \"Appearance\",\n        keywords: [\"auto\", \"system\"],\n        icon: iconEl(<ComputerDesktopIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"theme auto\"),\n      },\n      {\n        id: \"theme-light\",\n        label: \"Theme: Light\",\n        group: \"Appearance\",\n        icon: iconEl(<SunIcon className=\"h-4 w-4\" />),\n        shortcut: { mod: true, alt: true, key: \"l\" },\n        perform: () => console.log(\"theme light\"),\n      },\n      {\n        id: \"theme-dark\",\n        label: \"Theme: Dark\",\n        group: \"Appearance\",\n        icon: iconEl(<MoonIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"theme dark\"),\n      },\n      {\n        id: \"logout\",\n        label: \"Log out\",\n        description: \"End the current session\",\n        group: \"Account\",\n        icon: iconEl(<ArrowLeftStartOnRectangleIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"logout\"),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={() => console.log(\"onClose\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "commands",
+                "onClose"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `iconEl` could not be resolved statically."
+        },
+        "actions-command-palette--search": {
+          "id": "actions-command-palette--search",
+          "name": "Search",
+          "snippet": "const Search = () => (\n  <Component\n    isOpen\n    commands={[\n      {\n        id: \"goto-home\",\n        label: \"Go to Home\",\n        description: \"Navigate to the home view\",\n        group: \"Navigation\",\n        keywords: [\"start\", \"index\"],\n        icon: iconEl(<HomeIcon className=\"h-4 w-4\" />),\n        shortcut: { mod: true, shift: true, key: \"h\" },\n        perform: () => console.log(\"goto home\"),\n      },\n      {\n        id: \"goto-dashboard\",\n        label: \"Go to Dashboard\",\n        description: \"Open the dashboard view\",\n        group: \"Navigation\",\n        icon: iconEl(<Squares2X2Icon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"goto dashboard\"),\n      },\n      {\n        id: \"theme-auto\",\n        label: \"Theme: System\",\n        group: \"Appearance\",\n        keywords: [\"auto\", \"system\"],\n        icon: iconEl(<ComputerDesktopIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"theme auto\"),\n      },\n      {\n        id: \"theme-light\",\n        label: \"Theme: Light\",\n        group: \"Appearance\",\n        icon: iconEl(<SunIcon className=\"h-4 w-4\" />),\n        shortcut: { mod: true, alt: true, key: \"l\" },\n        perform: () => console.log(\"theme light\"),\n      },\n      {\n        id: \"theme-dark\",\n        label: \"Theme: Dark\",\n        group: \"Appearance\",\n        icon: iconEl(<MoonIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"theme dark\"),\n      },\n      {\n        id: \"logout\",\n        label: \"Log out\",\n        description: \"End the current session\",\n        group: \"Account\",\n        icon: iconEl(<ArrowLeftStartOnRectangleIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"logout\"),\n      },\n    ]}\n    onClose={() => console.log(\"onClose\")}\n  />\n);",
+          "template": [
+            "const Search = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": "\n    isOpen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "commands",
+              "text": "\n    commands={[\n      {\n        id: \"goto-home\",\n        label: \"Go to Home\",\n        description: \"Navigate to the home view\",\n        group: \"Navigation\",\n        keywords: [\"start\", \"index\"],\n        icon: iconEl(<HomeIcon className=\"h-4 w-4\" />),\n        shortcut: { mod: true, shift: true, key: \"h\" },\n        perform: () => console.log(\"goto home\"),\n      },\n      {\n        id: \"goto-dashboard\",\n        label: \"Go to Dashboard\",\n        description: \"Open the dashboard view\",\n        group: \"Navigation\",\n        icon: iconEl(<Squares2X2Icon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"goto dashboard\"),\n      },\n      {\n        id: \"theme-auto\",\n        label: \"Theme: System\",\n        group: \"Appearance\",\n        keywords: [\"auto\", \"system\"],\n        icon: iconEl(<ComputerDesktopIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"theme auto\"),\n      },\n      {\n        id: \"theme-light\",\n        label: \"Theme: Light\",\n        group: \"Appearance\",\n        icon: iconEl(<SunIcon className=\"h-4 w-4\" />),\n        shortcut: { mod: true, alt: true, key: \"l\" },\n        perform: () => console.log(\"theme light\"),\n      },\n      {\n        id: \"theme-dark\",\n        label: \"Theme: Dark\",\n        group: \"Appearance\",\n        icon: iconEl(<MoonIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"theme dark\"),\n      },\n      {\n        id: \"logout\",\n        label: \"Log out\",\n        description: \"End the current session\",\n        group: \"Account\",\n        icon: iconEl(<ArrowLeftStartOnRectangleIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"logout\"),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={() => console.log(\"onClose\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "commands",
+                "onClose"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `iconEl` could not be resolved statically."
+        },
+        "actions-command-palette--empty-search": {
+          "id": "actions-command-palette--empty-search",
+          "name": "Empty Search",
+          "snippet": "const EmptySearch = () => (\n  <Component\n    isOpen\n    commands={[\n      {\n        id: \"goto-home\",\n        label: \"Go to Home\",\n        description: \"Navigate to the home view\",\n        group: \"Navigation\",\n        keywords: [\"start\", \"index\"],\n        icon: iconEl(<HomeIcon className=\"h-4 w-4\" />),\n        shortcut: { mod: true, shift: true, key: \"h\" },\n        perform: () => console.log(\"goto home\"),\n      },\n      {\n        id: \"goto-dashboard\",\n        label: \"Go to Dashboard\",\n        description: \"Open the dashboard view\",\n        group: \"Navigation\",\n        icon: iconEl(<Squares2X2Icon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"goto dashboard\"),\n      },\n      {\n        id: \"theme-auto\",\n        label: \"Theme: System\",\n        group: \"Appearance\",\n        keywords: [\"auto\", \"system\"],\n        icon: iconEl(<ComputerDesktopIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"theme auto\"),\n      },\n      {\n        id: \"theme-light\",\n        label: \"Theme: Light\",\n        group: \"Appearance\",\n        icon: iconEl(<SunIcon className=\"h-4 w-4\" />),\n        shortcut: { mod: true, alt: true, key: \"l\" },\n        perform: () => console.log(\"theme light\"),\n      },\n      {\n        id: \"theme-dark\",\n        label: \"Theme: Dark\",\n        group: \"Appearance\",\n        icon: iconEl(<MoonIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"theme dark\"),\n      },\n      {\n        id: \"logout\",\n        label: \"Log out\",\n        description: \"End the current session\",\n        group: \"Account\",\n        icon: iconEl(<ArrowLeftStartOnRectangleIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"logout\"),\n      },\n    ]}\n    onClose={() => console.log(\"onClose\")}\n  />\n);",
+          "template": [
+            "const EmptySearch = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": "\n    isOpen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "commands",
+              "text": "\n    commands={[\n      {\n        id: \"goto-home\",\n        label: \"Go to Home\",\n        description: \"Navigate to the home view\",\n        group: \"Navigation\",\n        keywords: [\"start\", \"index\"],\n        icon: iconEl(<HomeIcon className=\"h-4 w-4\" />),\n        shortcut: { mod: true, shift: true, key: \"h\" },\n        perform: () => console.log(\"goto home\"),\n      },\n      {\n        id: \"goto-dashboard\",\n        label: \"Go to Dashboard\",\n        description: \"Open the dashboard view\",\n        group: \"Navigation\",\n        icon: iconEl(<Squares2X2Icon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"goto dashboard\"),\n      },\n      {\n        id: \"theme-auto\",\n        label: \"Theme: System\",\n        group: \"Appearance\",\n        keywords: [\"auto\", \"system\"],\n        icon: iconEl(<ComputerDesktopIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"theme auto\"),\n      },\n      {\n        id: \"theme-light\",\n        label: \"Theme: Light\",\n        group: \"Appearance\",\n        icon: iconEl(<SunIcon className=\"h-4 w-4\" />),\n        shortcut: { mod: true, alt: true, key: \"l\" },\n        perform: () => console.log(\"theme light\"),\n      },\n      {\n        id: \"theme-dark\",\n        label: \"Theme: Dark\",\n        group: \"Appearance\",\n        icon: iconEl(<MoonIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"theme dark\"),\n      },\n      {\n        id: \"logout\",\n        label: \"Log out\",\n        description: \"End the current session\",\n        group: \"Account\",\n        icon: iconEl(<ArrowLeftStartOnRectangleIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"logout\"),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={() => console.log(\"onClose\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "commands",
+                "onClose"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `iconEl` could not be resolved statically."
+        },
+        "actions-command-palette--click-command": {
+          "id": "actions-command-palette--click-command",
+          "name": "Click Command",
+          "snippet": "const ClickCommand = () => (\n  <Component\n    isOpen\n    commands={[\n      {\n        id: \"goto-home\",\n        label: \"Go to Home\",\n        description: \"Navigate to the home view\",\n        group: \"Navigation\",\n        keywords: [\"start\", \"index\"],\n        icon: iconEl(<HomeIcon className=\"h-4 w-4\" />),\n        shortcut: { mod: true, shift: true, key: \"h\" },\n        perform: () => console.log(\"goto home\"),\n      },\n      {\n        id: \"goto-dashboard\",\n        label: \"Go to Dashboard\",\n        description: \"Open the dashboard view\",\n        group: \"Navigation\",\n        icon: iconEl(<Squares2X2Icon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"goto dashboard\"),\n      },\n      {\n        id: \"theme-auto\",\n        label: \"Theme: System\",\n        group: \"Appearance\",\n        keywords: [\"auto\", \"system\"],\n        icon: iconEl(<ComputerDesktopIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"theme auto\"),\n      },\n      {\n        id: \"theme-light\",\n        label: \"Theme: Light\",\n        group: \"Appearance\",\n        icon: iconEl(<SunIcon className=\"h-4 w-4\" />),\n        shortcut: { mod: true, alt: true, key: \"l\" },\n        perform: () => console.log(\"theme light\"),\n      },\n      {\n        id: \"theme-dark\",\n        label: \"Theme: Dark\",\n        group: \"Appearance\",\n        icon: iconEl(<MoonIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"theme dark\"),\n      },\n      {\n        id: \"logout\",\n        label: \"Log out\",\n        description: \"End the current session\",\n        group: \"Account\",\n        icon: iconEl(<ArrowLeftStartOnRectangleIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"logout\"),\n      },\n    ]}\n    onClose={() => console.log(\"onClose\")}\n  />\n);",
+          "template": [
+            "const ClickCommand = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": "\n    isOpen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "commands",
+              "text": "\n    commands={[\n      {\n        id: \"goto-home\",\n        label: \"Go to Home\",\n        description: \"Navigate to the home view\",\n        group: \"Navigation\",\n        keywords: [\"start\", \"index\"],\n        icon: iconEl(<HomeIcon className=\"h-4 w-4\" />),\n        shortcut: { mod: true, shift: true, key: \"h\" },\n        perform: () => console.log(\"goto home\"),\n      },\n      {\n        id: \"goto-dashboard\",\n        label: \"Go to Dashboard\",\n        description: \"Open the dashboard view\",\n        group: \"Navigation\",\n        icon: iconEl(<Squares2X2Icon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"goto dashboard\"),\n      },\n      {\n        id: \"theme-auto\",\n        label: \"Theme: System\",\n        group: \"Appearance\",\n        keywords: [\"auto\", \"system\"],\n        icon: iconEl(<ComputerDesktopIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"theme auto\"),\n      },\n      {\n        id: \"theme-light\",\n        label: \"Theme: Light\",\n        group: \"Appearance\",\n        icon: iconEl(<SunIcon className=\"h-4 w-4\" />),\n        shortcut: { mod: true, alt: true, key: \"l\" },\n        perform: () => console.log(\"theme light\"),\n      },\n      {\n        id: \"theme-dark\",\n        label: \"Theme: Dark\",\n        group: \"Appearance\",\n        icon: iconEl(<MoonIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"theme dark\"),\n      },\n      {\n        id: \"logout\",\n        label: \"Log out\",\n        description: \"End the current session\",\n        group: \"Account\",\n        icon: iconEl(<ArrowLeftStartOnRectangleIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"logout\"),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={() => console.log(\"onClose\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "commands",
+                "onClose"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `iconEl` could not be resolved statically."
+        },
+        "actions-command-palette--keyboard-navigation": {
+          "id": "actions-command-palette--keyboard-navigation",
+          "name": "Keyboard Navigation",
+          "snippet": "const KeyboardNavigation = () => (\n  <Component\n    isOpen\n    commands={[\n      {\n        id: \"goto-home\",\n        label: \"Go to Home\",\n        description: \"Navigate to the home view\",\n        group: \"Navigation\",\n        keywords: [\"start\", \"index\"],\n        icon: iconEl(<HomeIcon className=\"h-4 w-4\" />),\n        shortcut: { mod: true, shift: true, key: \"h\" },\n        perform: () => console.log(\"goto home\"),\n      },\n      {\n        id: \"goto-dashboard\",\n        label: \"Go to Dashboard\",\n        description: \"Open the dashboard view\",\n        group: \"Navigation\",\n        icon: iconEl(<Squares2X2Icon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"goto dashboard\"),\n      },\n      {\n        id: \"theme-auto\",\n        label: \"Theme: System\",\n        group: \"Appearance\",\n        keywords: [\"auto\", \"system\"],\n        icon: iconEl(<ComputerDesktopIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"theme auto\"),\n      },\n      {\n        id: \"theme-light\",\n        label: \"Theme: Light\",\n        group: \"Appearance\",\n        icon: iconEl(<SunIcon className=\"h-4 w-4\" />),\n        shortcut: { mod: true, alt: true, key: \"l\" },\n        perform: () => console.log(\"theme light\"),\n      },\n      {\n        id: \"theme-dark\",\n        label: \"Theme: Dark\",\n        group: \"Appearance\",\n        icon: iconEl(<MoonIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"theme dark\"),\n      },\n      {\n        id: \"logout\",\n        label: \"Log out\",\n        description: \"End the current session\",\n        group: \"Account\",\n        icon: iconEl(<ArrowLeftStartOnRectangleIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"logout\"),\n      },\n    ]}\n    onClose={() => console.log(\"onClose\")}\n  />\n);",
+          "template": [
+            "const KeyboardNavigation = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": "\n    isOpen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "commands",
+              "text": "\n    commands={[\n      {\n        id: \"goto-home\",\n        label: \"Go to Home\",\n        description: \"Navigate to the home view\",\n        group: \"Navigation\",\n        keywords: [\"start\", \"index\"],\n        icon: iconEl(<HomeIcon className=\"h-4 w-4\" />),\n        shortcut: { mod: true, shift: true, key: \"h\" },\n        perform: () => console.log(\"goto home\"),\n      },\n      {\n        id: \"goto-dashboard\",\n        label: \"Go to Dashboard\",\n        description: \"Open the dashboard view\",\n        group: \"Navigation\",\n        icon: iconEl(<Squares2X2Icon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"goto dashboard\"),\n      },\n      {\n        id: \"theme-auto\",\n        label: \"Theme: System\",\n        group: \"Appearance\",\n        keywords: [\"auto\", \"system\"],\n        icon: iconEl(<ComputerDesktopIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"theme auto\"),\n      },\n      {\n        id: \"theme-light\",\n        label: \"Theme: Light\",\n        group: \"Appearance\",\n        icon: iconEl(<SunIcon className=\"h-4 w-4\" />),\n        shortcut: { mod: true, alt: true, key: \"l\" },\n        perform: () => console.log(\"theme light\"),\n      },\n      {\n        id: \"theme-dark\",\n        label: \"Theme: Dark\",\n        group: \"Appearance\",\n        icon: iconEl(<MoonIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"theme dark\"),\n      },\n      {\n        id: \"logout\",\n        label: \"Log out\",\n        description: \"End the current session\",\n        group: \"Account\",\n        icon: iconEl(<ArrowLeftStartOnRectangleIcon className=\"h-4 w-4\" />),\n        perform: () => console.log(\"logout\"),\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={() => console.log(\"onClose\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "commands",
+                "onClose"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `iconEl` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

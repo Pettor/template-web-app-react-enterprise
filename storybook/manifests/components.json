@@ -1,0 +1,400 @@
+{
+  "v": 1,
+  "components": {
+    "actions-command-palette": {
+      "id": "actions-command-palette",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/actions-command-palette.json#/components/actions-command-palette"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/actions-command-palette.json#/components/actions-command-palette"
+      }
+    },
+    "actions-quick-menu": {
+      "id": "actions-quick-menu",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/actions-quick-menu.json#/components/actions-quick-menu"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/actions-quick-menu.json#/components/actions-quick-menu"
+      }
+    },
+    "actions-theme-selector": {
+      "id": "actions-theme-selector",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/actions-theme-selector.json#/components/actions-theme-selector"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/actions-theme-selector.json#/components/actions-theme-selector"
+      }
+    },
+    "display-confetti-burst": {
+      "id": "display-confetti-burst",
+      "name": "Component",
+      "description": "A one-shot burst of confetti from the centre of its parent. Renders nothing for reduced motion.",
+      "docgen": {
+        "$ref": "../services/core/docgen/display-confetti-burst.json#/components/display-confetti-burst"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/display-confetti-burst.json#/components/display-confetti-burst"
+      }
+    },
+    "display-gauge": {
+      "id": "display-gauge",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/display-gauge.json#/components/display-gauge"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/display-gauge.json#/components/display-gauge"
+      }
+    },
+    "display-grid-item": {
+      "id": "display-grid-item",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/display-grid-item.json#/components/display-grid-item"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/display-grid-item.json#/components/display-grid-item"
+      }
+    },
+    "display-sparkline": {
+      "id": "display-sparkline",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/display-sparkline.json#/components/display-sparkline"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/display-sparkline.json#/components/display-sparkline"
+      }
+    },
+    "display-sync-status-card": {
+      "id": "display-sync-status-card",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/display-sync-status-card.json#/components/display-sync-status-card"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/display-sync-status-card.json#/components/display-sync-status-card"
+      }
+    },
+    "feedback-about": {
+      "id": "feedback-about",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-about.json#/components/feedback-about"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-about.json#/components/feedback-about"
+      }
+    },
+    "feedback-pwa-offline": {
+      "id": "feedback-pwa-offline",
+      "name": "PWAOffline",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-pwa-offline.json#/components/feedback-pwa-offline"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-pwa-offline.json#/components/feedback-pwa-offline"
+      }
+    },
+    "feedback-pwa-update": {
+      "id": "feedback-pwa-update",
+      "name": "PWAUpdate",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-pwa-update.json#/components/feedback-pwa-update"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-pwa-update.json#/components/feedback-pwa-update"
+      }
+    },
+    "feedback-settings-modal": {
+      "id": "feedback-settings-modal",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-settings-modal.json#/components/feedback-settings-modal"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-settings-modal.json#/components/feedback-settings-modal"
+      }
+    },
+    "feedback-sync-outdated": {
+      "id": "feedback-sync-outdated",
+      "name": "SyncOutdated",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-sync-outdated.json#/components/feedback-sync-outdated"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-sync-outdated.json#/components/feedback-sync-outdated"
+      }
+    },
+    "feedback-whats-new-dialog": {
+      "id": "feedback-whats-new-dialog",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-whats-new-dialog.json#/components/feedback-whats-new-dialog"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-whats-new-dialog.json#/components/feedback-whats-new-dialog"
+      }
+    },
+    "forms-forgot-password": {
+      "id": "forms-forgot-password",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-forgot-password.json#/components/forms-forgot-password"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-forgot-password.json#/components/forms-forgot-password"
+      }
+    },
+    "forms-login": {
+      "id": "forms-login",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-login.json#/components/forms-login"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-login.json#/components/forms-login"
+      }
+    },
+    "forms-sign-up": {
+      "id": "forms-sign-up",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-sign-up.json#/components/forms-sign-up"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-sign-up.json#/components/forms-sign-up"
+      }
+    },
+    "input-input-field": {
+      "id": "input-input-field",
+      "name": "InputFieldWrapper",
+      "docgen": {
+        "$ref": "../services/core/docgen/input-input-field.json#/components/input-input-field"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/input-input-field.json#/components/input-input-field"
+      }
+    },
+    "input-search-field": {
+      "id": "input-search-field",
+      "name": "SearchFieldWrapper",
+      "docgen": {
+        "$ref": "../services/core/docgen/input-search-field.json#/components/input-search-field"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/input-search-field.json#/components/input-search-field"
+      }
+    },
+    "input-notes-panel": {
+      "id": "input-notes-panel",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/input-notes-panel.json#/components/input-notes-panel"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/input-notes-panel.json#/components/input-notes-panel"
+      }
+    },
+    "navigation-navbar-content": {
+      "id": "navigation-navbar-content",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-navbar-content.json#/components/navigation-navbar-content"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-navbar-content.json#/components/navigation-navbar-content"
+      }
+    },
+    "core-route-error": {
+      "id": "core-route-error",
+      "name": "RouteError",
+      "docgen": {
+        "$ref": "../services/core/docgen/core-route-error.json#/components/core-route-error"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/core-route-error.json#/components/core-route-error"
+      }
+    },
+    "core-route-loading": {
+      "id": "core-route-loading",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/core-route-loading.json#/components/core-route-loading"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/core-route-loading.json#/components/core-route-loading"
+      }
+    },
+    "design-system-colors": {
+      "id": "design-system-colors",
+      "name": "Colors",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-colors.json#/components/design-system-colors"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-colors.json#/components/design-system-colors"
+      }
+    },
+    "design-system-typography": {
+      "id": "design-system-typography",
+      "name": "Typography",
+      "docgen": {
+        "$ref": "../services/core/docgen/design-system-typography.json#/components/design-system-typography"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/design-system-typography.json#/components/design-system-typography"
+      }
+    },
+    "views-dashboard": {
+      "id": "views-dashboard",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/views-dashboard.json#/components/views-dashboard"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/views-dashboard.json#/components/views-dashboard"
+      }
+    },
+    "views-forgot-password": {
+      "id": "views-forgot-password",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/views-forgot-password.json#/components/views-forgot-password"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/views-forgot-password.json#/components/views-forgot-password"
+      }
+    },
+    "views-home": {
+      "id": "views-home",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/views-home.json#/components/views-home"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/views-home.json#/components/views-home"
+      }
+    },
+    "views-login": {
+      "id": "views-login",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/views-login.json#/components/views-login"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/views-login.json#/components/views-login"
+      }
+    },
+    "views-notes": {
+      "id": "views-notes",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/views-notes.json#/components/views-notes"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/views-notes.json#/components/views-notes"
+      }
+    },
+    "views-sign-up": {
+      "id": "views-sign-up",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/views-sign-up.json#/components/views-sign-up"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/views-sign-up.json#/components/views-sign-up"
+      }
+    },
+    "shared-branding-logo": {
+      "id": "shared-branding-logo",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/shared-branding-logo.json#/components/shared-branding-logo"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shared-branding-logo.json#/components/shared-branding-logo"
+      }
+    },
+    "shared-branding-logo-full": {
+      "id": "shared-branding-logo-full",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/shared-branding-logo-full.json#/components/shared-branding-logo-full"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shared-branding-logo-full.json#/components/shared-branding-logo-full"
+      }
+    },
+    "shared-icons-social": {
+      "id": "shared-icons-social",
+      "name": "Social",
+      "docgen": {
+        "$ref": "../services/core/docgen/shared-icons-social.json#/components/shared-icons-social"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shared-icons-social.json#/components/shared-icons-social"
+      }
+    },
+    "shared-layout-background-blue-fade": {
+      "id": "shared-layout-background-blue-fade",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/shared-layout-background-blue-fade.json#/components/shared-layout-background-blue-fade"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shared-layout-background-blue-fade.json#/components/shared-layout-background-blue-fade"
+      }
+    },
+    "shared-layout-background-grid": {
+      "id": "shared-layout-background-grid",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/shared-layout-background-grid.json#/components/shared-layout-background-grid"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shared-layout-background-grid.json#/components/shared-layout-background-grid"
+      }
+    },
+    "shared-layout-basic": {
+      "id": "shared-layout-basic",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/shared-layout-basic.json#/components/shared-layout-basic"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shared-layout-basic.json#/components/shared-layout-basic"
+      }
+    },
+    "shared-layout-navbar": {
+      "id": "shared-layout-navbar",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/shared-layout-navbar.json#/components/shared-layout-navbar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shared-layout-navbar.json#/components/shared-layout-navbar"
+      }
+    },
+    "shared-navigation-navbar": {
+      "id": "shared-navigation-navbar",
+      "name": "Component",
+      "docgen": {
+        "$ref": "../services/core/docgen/shared-navigation-navbar.json#/components/shared-navigation-navbar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/shared-navigation-navbar.json#/components/shared-navigation-navbar"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "react-component-meta",
+    "durationMs": 0
+  }
+}

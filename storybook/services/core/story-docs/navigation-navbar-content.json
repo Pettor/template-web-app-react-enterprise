@@ -1,0 +1,111 @@
+{
+  "components": {
+    "navigation-navbar-content": {
+      "id": "navigation-navbar-content",
+      "name": "Component",
+      "path": "../web/src/components/navigation/navbar-content/NavbarContent.stories.tsx",
+      "import": "import { NavbarContent as Component } from './NavbarContent';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "navigation-navbar-content--responsive": {
+          "id": "navigation-navbar-content--responsive",
+          "name": "Responsive",
+          "snippet": "const Responsive = () => <Component />;",
+          "template": [
+            "const Responsive = () => <Component",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `...NavbarContentCommonData` could not be resolved statically."
+        },
+        "navigation-navbar-content--desktop": {
+          "id": "navigation-navbar-content--desktop",
+          "name": "Desktop",
+          "snippet": "const Desktop = () => <Component />;",
+          "template": [
+            "const Desktop = () => <Component",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `...NavbarContentCommonData` could not be resolved statically."
+        },
+        "navigation-navbar-content--phone": {
+          "id": "navigation-navbar-content--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => <Component />;",
+          "template": [
+            "const Phone = () => <Component",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `...NavbarContentCommonData` could not be resolved statically."
+        },
+        "navigation-navbar-content--interaction": {
+          "id": "navigation-navbar-content--interaction",
+          "name": "Interaction",
+          "snippet": "const Interaction = () => <Component />;",
+          "template": [
+            "const Interaction = () => <Component",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `...NavbarContentCommonData` could not be resolved statically."
+        },
+        "navigation-navbar-content--with-sync-status": {
+          "id": "navigation-navbar-content--with-sync-status",
+          "name": "With Sync Status",
+          "snippet": "const WithSyncStatus = () => (\n  <Component\n    syncStatus={{\n      status: { state: \"synced\", method: \"github\", folderName: \"you/app-data\", lastSyncedAt: new Date().toISOString() },\n      onPress: fn(),\n    }}\n  />\n);",
+          "template": [
+            "const WithSyncStatus = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "syncStatus",
+              "text": "\n    syncStatus={{\n      status: { state: \"synced\", method: \"github\", folderName: \"you/app-data\", lastSyncedAt: new Date().toISOString() },\n      onPress: fn(),\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "syncStatus"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `...defaultArgs` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,85 @@
+{
+  "components": {
+    "views-notes": {
+      "id": "views-notes",
+      "path": "../web/src/views/notes/NotesView.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "NotesView",
+        "exportName": "NotesView",
+        "filePath": "../web/src/views/notes/NotesView.tsx",
+        "props": {
+          "notes": {
+            "name": "notes",
+            "required": true,
+            "type": {
+              "name": "NotesPanelProps"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NotesViewProps",
+              "fileName": "../web/src/views/notes/NotesView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NotesViewProps",
+                "fileName": "../web/src/views/notes/NotesView.tsx"
+              }
+            ]
+          },
+          "syncStatus": {
+            "name": "syncStatus",
+            "required": true,
+            "type": {
+              "name": "SyncStatusCardProps"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NotesViewProps",
+              "fileName": "../web/src/views/notes/NotesView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NotesViewProps",
+                "fileName": "../web/src/views/notes/NotesView.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "notes": {
+          "name": "notes",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "NotesPanelProps"
+          },
+          "table": {
+            "type": {
+              "summary": "NotesPanelProps"
+            }
+          }
+        },
+        "syncStatus": {
+          "name": "syncStatus",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "SyncStatusCardProps"
+          },
+          "table": {
+            "type": {
+              "summary": "SyncStatusCardProps"
+            }
+          }
+        }
+      }
+    }
+  }
+}

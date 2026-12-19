@@ -1,0 +1,17 @@
+{
+  "components": {
+    "shared-layout-background-grid": {
+      "id": "shared-layout-background-grid",
+      "path": "../../packages/ui/src/Layout/Background/GridBackground.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "GridBackground",
+        "exportName": "GridBackground",
+        "filePath": "../../packages/ui/src/Layout/Background/GridBackground.tsx",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

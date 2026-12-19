@@ -1,0 +1,158 @@
+{
+  "components": {
+    "input-notes-panel": {
+      "id": "input-notes-panel",
+      "path": "../web/src/components/input/notes-panel/NotesPanel.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "NotesPanel",
+        "exportName": "NotesPanel",
+        "filePath": "../web/src/components/input/notes-panel/NotesPanel.tsx",
+        "props": {
+          "notes": {
+            "name": "notes",
+            "required": true,
+            "type": {
+              "name": "{ schema: \"app.note/v1\"; id: string; title: string; body: string; tags: string[]; pinned: boolean; status: \"active\" | \"archived\"; createdAt: string; updatedAt: string; }[]",
+              "element": {
+                "name": "{ schema: \"app.note/v1\"; id: string; title: string; body: string; tags: string[]; pinned: boolean; status: \"active\" | \"archived\"; createdAt: string; updatedAt: string; }"
+              }
+            },
+            "description": "Active notes in display order.",
+            "defaultValue": null,
+            "parent": {
+              "name": "NotesPanelProps",
+              "fileName": "../web/src/components/input/notes-panel/NotesPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NotesPanelProps",
+                "fileName": "../web/src/components/input/notes-panel/NotesPanel.tsx"
+              }
+            ]
+          },
+          "onAdd": {
+            "name": "onAdd",
+            "required": true,
+            "type": {
+              "name": "(draft: NoteDraft) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NotesPanelProps",
+              "fileName": "../web/src/components/input/notes-panel/NotesPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NotesPanelProps",
+                "fileName": "../web/src/components/input/notes-panel/NotesPanel.tsx"
+              }
+            ]
+          },
+          "onTogglePinned": {
+            "name": "onTogglePinned",
+            "required": true,
+            "type": {
+              "name": "(id: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NotesPanelProps",
+              "fileName": "../web/src/components/input/notes-panel/NotesPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NotesPanelProps",
+                "fileName": "../web/src/components/input/notes-panel/NotesPanel.tsx"
+              }
+            ]
+          },
+          "onArchive": {
+            "name": "onArchive",
+            "required": true,
+            "type": {
+              "name": "(id: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NotesPanelProps",
+              "fileName": "../web/src/components/input/notes-panel/NotesPanel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NotesPanelProps",
+                "fileName": "../web/src/components/input/notes-panel/NotesPanel.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "notes": {
+          "name": "notes",
+          "description": "Active notes in display order.",
+          "type": {
+            "required": true,
+            "raw": "{ schema: \"app.note/v1\"; id: string; title: string; body: string; tags: string[]; pinned: boolean; status: \"active\" | \"archived\"; createdAt: string; updatedAt: string; }[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "{ schema: \"app.note/v1\"; id: string; title: string; body: string; tags: string[]; pinned: boolean; status: \"active\" | \"archived\"; createdAt: string; updatedAt: string; }"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "{ schema: \"app.note/v1\"; id: string; title: string; body: string; tags: string[]; pinned: boolean; status: \"active\" | \"archived\"; createdAt: string; updatedAt: string; }[]"
+            }
+          }
+        },
+        "onAdd": {
+          "name": "onAdd",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(draft: NoteDraft) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(draft: NoteDraft) => void"
+            }
+          }
+        },
+        "onTogglePinned": {
+          "name": "onTogglePinned",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(id: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(id: string) => void"
+            }
+          }
+        },
+        "onArchive": {
+          "name": "onArchive",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(id: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(id: string) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

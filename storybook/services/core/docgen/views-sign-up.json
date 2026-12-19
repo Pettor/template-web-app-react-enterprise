@@ -1,0 +1,117 @@
+{
+  "components": {
+    "views-sign-up": {
+      "id": "views-sign-up",
+      "path": "../web/src/views/sign-up/SignUpView.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SignUpView",
+        "exportName": "SignUpView",
+        "filePath": "../web/src/views/sign-up/SignUpView.tsx",
+        "props": {
+          "appName": {
+            "name": "appName",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SignUpViewProps",
+              "fileName": "../web/src/views/sign-up/SignUpView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SignUpViewProps",
+                "fileName": "../web/src/views/sign-up/SignUpView.tsx"
+              }
+            ]
+          },
+          "signUpForm": {
+            "name": "signUpForm",
+            "required": true,
+            "type": {
+              "name": "SignUpFormProps"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SignUpViewProps",
+              "fileName": "../web/src/views/sign-up/SignUpView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SignUpViewProps",
+                "fileName": "../web/src/views/sign-up/SignUpView.tsx"
+              }
+            ]
+          },
+          "onBack": {
+            "name": "onBack",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SignUpViewProps",
+              "fileName": "../web/src/views/sign-up/SignUpView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SignUpViewProps",
+                "fileName": "../web/src/views/sign-up/SignUpView.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "appName": {
+          "name": "appName",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "signUpForm": {
+          "name": "signUpForm",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "SignUpFormProps"
+          },
+          "table": {
+            "type": {
+              "summary": "SignUpFormProps"
+            }
+          }
+        },
+        "onBack": {
+          "name": "onBack",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

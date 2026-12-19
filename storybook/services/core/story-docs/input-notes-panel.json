@@ -1,0 +1,199 @@
+{
+  "components": {
+    "input-notes-panel": {
+      "id": "input-notes-panel",
+      "name": "Component",
+      "path": "../web/src/components/input/notes-panel/NotesPanel.stories.tsx",
+      "import": "import { NotesPanel as Component } from './NotesPanel';\nimport { createNote } from '~/core/data/AppData';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "input-notes-panel--default": {
+          "id": "input-notes-panel--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Component\n    notes={[\n      pinned,\n      createNote(\n        { title: \"Book the venue\", body: \"Ask for the big room.\\nCheck parking.\" },\n        new Date(\"2026-10-21T09:00:00Z\"),\n        \"N2\"\n      ),\n    ]}\n    onAdd={fn()}\n    onTogglePinned={fn()}\n    onArchive={fn()}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": "\n    notes={[\n      pinned,\n      createNote(\n        { title: \"Book the venue\", body: \"Ask for the big room.\\nCheck parking.\" },\n        new Date(\"2026-10-21T09:00:00Z\"),\n        \"N2\"\n      ),\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onAdd",
+              "text": "\n    onAdd={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onTogglePinned",
+              "text": "\n    onTogglePinned={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onArchive",
+              "text": "\n    onArchive={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "notes",
+                "onAdd",
+                "onTogglePinned",
+                "onArchive"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `pinned` could not be resolved statically."
+        },
+        "input-notes-panel--empty": {
+          "id": "input-notes-panel--empty",
+          "name": "Empty",
+          "snippet": "const Empty = () => (\n  <Component notes={[]} onAdd={fn()} onTogglePinned={fn()} onArchive={fn()} />\n);",
+          "template": [
+            "const Empty = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": " notes={[]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onAdd",
+              "text": " onAdd={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onTogglePinned",
+              "text": " onTogglePinned={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onArchive",
+              "text": " onArchive={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "notes",
+                "onAdd",
+                "onTogglePinned",
+                "onArchive"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "input-notes-panel--adds-a-note": {
+          "id": "input-notes-panel--adds-a-note",
+          "name": "Adds A Note",
+          "snippet": "const AddsANote = () => (\n  <Component notes={[]} onAdd={fn()} onTogglePinned={fn()} onArchive={fn()} />\n);",
+          "template": [
+            "const AddsANote = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": " notes={[]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onAdd",
+              "text": " onAdd={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onTogglePinned",
+              "text": " onTogglePinned={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onArchive",
+              "text": " onArchive={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "notes",
+                "onAdd",
+                "onTogglePinned",
+                "onArchive"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "input-notes-panel--pins-and-archives": {
+          "id": "input-notes-panel--pins-and-archives",
+          "name": "Pins And Archives",
+          "snippet": "const PinsAndArchives = () => (\n  <Component\n    notes={[\n      pinned,\n      createNote(\n        { title: \"Book the venue\", body: \"Ask for the big room.\\nCheck parking.\" },\n        new Date(\"2026-10-21T09:00:00Z\"),\n        \"N2\"\n      ),\n    ]}\n    onAdd={fn()}\n    onTogglePinned={fn()}\n    onArchive={fn()}\n  />\n);",
+          "template": [
+            "const PinsAndArchives = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": "\n    notes={[\n      pinned,\n      createNote(\n        { title: \"Book the venue\", body: \"Ask for the big room.\\nCheck parking.\" },\n        new Date(\"2026-10-21T09:00:00Z\"),\n        \"N2\"\n      ),\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onAdd",
+              "text": "\n    onAdd={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onTogglePinned",
+              "text": "\n    onTogglePinned={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onArchive",
+              "text": "\n    onArchive={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "notes",
+                "onAdd",
+                "onTogglePinned",
+                "onArchive"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `pinned` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

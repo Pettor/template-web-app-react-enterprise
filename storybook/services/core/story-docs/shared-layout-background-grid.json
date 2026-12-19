@@ -1,0 +1,47 @@
+{
+  "components": {
+    "shared-layout-background-grid": {
+      "id": "shared-layout-background-grid",
+      "name": "Component",
+      "path": "../../packages/ui/src/Layout/Background/GridBackground.stories.tsx",
+      "import": "import { GridBackground as Component } from '@package/ui';",
+      "stories": {
+        "shared-layout-background-grid--default": {
+          "id": "shared-layout-background-grid--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Component />;",
+          "template": [
+            "const Default = () => <Component",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "shared-layout-background-grid--interaction": {
+          "id": "shared-layout-background-grid--interaction",
+          "name": "Interaction",
+          "snippet": "const Interaction = () => <Component />;",
+          "template": [
+            "const Interaction = () => <Component",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

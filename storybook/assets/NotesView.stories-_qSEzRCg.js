@@ -1,0 +1,16 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{B as t,a as n,i as r,r as i,z as a}from"./iframe-BRdDGlSJ.js";import{a as o,i as s,n as c,t as l}from"./AppData-Dk-Cp6wW.js";import{n as u,t as d}from"./SyncStatusCard-DweulvOe.js";import{n as f,t as p}from"./NavbarLayoutDecorator-w2g2Dl1V.js";function m({notes:e,syncStatus:t}){let n=r();return(0,h.jsxs)(`div`,{className:`mx-auto flex w-full max-w-3xl flex-col gap-6 py-6`,children:[(0,h.jsxs)(`div`,{className:`flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end`,children:[(0,h.jsxs)(`div`,{className:`flex flex-col gap-1`,children:[(0,h.jsx)(`h1`,{className:`from-accent to-danger bg-gradient-to-r bg-clip-text text-2xl font-bold tracking-tight text-transparent md:text-3xl`,children:n.formatMessage({description:`NotesView: heading - page title`,defaultMessage:`Notes`,id:`Twat7D`})}),(0,h.jsx)(`p`,{className:`text-default-500 text-sm`,children:n.formatMessage({description:`NotesView: body - page subtitle`,defaultMessage:`A small example of local-first data you can sync to a folder or GitHub.`,id:`hW4Vbr`})})]}),(0,h.jsx)(`div`,{className:`w-full sm:w-64`,children:(0,h.jsx)(d,{...t})})]}),(0,h.jsx)(s,{...e})]})}var h;function g(){return(g=e((()=>{i(),u(),o(),h=n()})))()}var _,v,y,b,x,S,C,w,T;function E(){return(E=e((()=>{a(),g(),c(),f(),t(),{expect:_,fn:v}=__STORYBOOK_MODULE_TEST__,y=Date.parse(`2026-10-21T10:00:00Z`),b={component:m,title:`Views/Notes`,tags:[`autodocs`],decorators:[p()],parameters:{layout:`fullscreen`}},x={notes:{notes:[l({title:`Plan the launch`,body:`Draft the announcement.`},new Date(y),`N1`),l({title:`Book the venue`},new Date(y-36e5),`N2`)],onAdd:v(),onTogglePinned:v(),onArchive:v()},syncStatus:{now:y,status:{state:`synced`,method:`github`,folderName:`you/app-data`,lastSyncedAt:`2026-10-21T09:58:00Z`},onPress:v()}},S={args:x,play:async({args:e,canvas:t,userEvent:n})=>{await n.click(t.getByTestId(`sync-status`)),await _(e.syncStatus.onPress).toHaveBeenCalled()}},C={args:{...x,notes:{...x.notes,notes:[]},syncStatus:{...x.syncStatus,status:{state:`local`,method:`local`}}}},w={args:x,globals:{viewport:{value:`iphonex`}}},T=[`Default`,`LocalOnly`,`Phone`],S.parameters={...S.parameters,docs:{...S.parameters?.docs,source:{originalSource:`{
+  args: defaultArgs,
+  play: async ({ args, canvas, userEvent }) => {
+    await userEvent.click(canvas.getByTestId("sync-status"));
+    await expect(args.syncStatus.onPress).toHaveBeenCalled();
+  },
+}`,...S.parameters?.docs?.source}}},C.parameters={...C.parameters,docs:{...C.parameters?.docs,source:{originalSource:`{
+  args: {
+    ...defaultArgs,
+    notes: { ...defaultArgs.notes, notes: [] },
+    syncStatus: { ...defaultArgs.syncStatus, status: { state: "local", method: "local" } },
+  },
+}`,...C.parameters?.docs?.source}}},w.parameters={...w.parameters,docs:{...w.parameters?.docs,source:{originalSource:`{
+  args: defaultArgs,
+  globals: { viewport: { value: "iphonex" } },
+}`,...w.parameters?.docs?.source}}}})))()}E();export{S as Default,C as LocalOnly,w as Phone,T as __namedExportsOrder,b as default};

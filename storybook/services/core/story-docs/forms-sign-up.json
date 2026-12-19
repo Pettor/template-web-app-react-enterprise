@@ -1,0 +1,141 @@
+{
+  "components": {
+    "forms-sign-up": {
+      "id": "forms-sign-up",
+      "name": "Component",
+      "path": "../web/src/components/forms/sign-up/SignUpForm.stories.tsx",
+      "import": "import { SignUpForm as Component } from './SignUpForm';",
+      "stories": {
+        "forms-sign-up--standard": {
+          "id": "forms-sign-up--standard",
+          "name": "Standard",
+          "snippet": "const Standard = () => (\n  <Component loading={false} onSubmit={() => console.log(\"onSubmit\")} />\n);",
+          "template": [
+            "const Standard = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": " loading={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": " onSubmit={() => console.log(\"onSubmit\")}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "loading",
+                "onSubmit"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "forms-sign-up--success": {
+          "id": "forms-sign-up--success",
+          "name": "Success",
+          "snippet": "const Success = () => (\n  <Component loading={false} onSubmit={() => console.log(\"onSubmit\")} />\n);",
+          "template": [
+            "const Success = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": " loading={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": " onSubmit={() => console.log(\"onSubmit\")}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "loading",
+                "onSubmit"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "forms-sign-up--missing-fields": {
+          "id": "forms-sign-up--missing-fields",
+          "name": "Missing Fields",
+          "snippet": "const MissingFields = () => (\n  <Component loading={false} onSubmit={() => console.log(\"onSubmit\")} />\n);",
+          "template": [
+            "const MissingFields = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": " loading={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": " onSubmit={() => console.log(\"onSubmit\")}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "loading",
+                "onSubmit"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "forms-sign-up--incorrect-password": {
+          "id": "forms-sign-up--incorrect-password",
+          "name": "Incorrect Password",
+          "snippet": "const IncorrectPassword = () => (\n  <Component loading={false} onSubmit={() => console.log(\"onSubmit\")} />\n);",
+          "template": [
+            "const IncorrectPassword = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": " loading={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": " onSubmit={() => console.log(\"onSubmit\")}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "loading",
+                "onSubmit"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

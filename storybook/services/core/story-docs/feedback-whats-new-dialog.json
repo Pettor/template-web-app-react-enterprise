@@ -1,0 +1,201 @@
+{
+  "components": {
+    "feedback-whats-new-dialog": {
+      "id": "feedback-whats-new-dialog",
+      "name": "Component",
+      "path": "../web/src/components/feedback/whats-new-dialog/WhatsNewDialog.stories.tsx",
+      "import": "import { WhatsNewDialog as Component } from './WhatsNewDialog';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "feedback-whats-new-dialog--default": {
+          "id": "feedback-whats-new-dialog--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Component isOpen appName=\"Web App\" releases={[latest]} onClose={fn()} />\n);",
+          "template": [
+            "const Default = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": " isOpen",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "appName",
+              "text": " appName=\"Web App\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "releases",
+              "text": " releases={[latest]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": " onClose={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "appName",
+                "releases",
+                "onClose"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `latest` could not be resolved statically."
+        },
+        "feedback-whats-new-dialog--several-versions": {
+          "id": "feedback-whats-new-dialog--several-versions",
+          "name": "Several Versions",
+          "snippet": "const SeveralVersions = () => (\n  <Component\n    isOpen\n    appName=\"Web App\"\n    releases={[latest, previous]}\n    onClose={fn()}\n  />\n);",
+          "template": [
+            "const SeveralVersions = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": "\n    isOpen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "appName",
+              "text": "\n    appName=\"Web App\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "releases",
+              "text": "\n    releases={[latest, previous]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "appName",
+                "releases",
+                "onClose"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `latest`, `previous` could not be resolved statically."
+        },
+        "feedback-whats-new-dialog--highlights-only": {
+          "id": "feedback-whats-new-dialog--highlights-only",
+          "name": "Highlights Only",
+          "snippet": "const HighlightsOnly = () => (\n  <Component isOpen appName=\"Web App\" releases={[previous]} onClose={fn()} />\n);",
+          "template": [
+            "const HighlightsOnly = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": " isOpen",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "appName",
+              "text": " appName=\"Web App\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "releases",
+              "text": " releases={[previous]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": " onClose={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "appName",
+                "releases",
+                "onClose"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "warning": "Incomplete snippet: `previous` could not be resolved statically."
+        },
+        "feedback-whats-new-dialog--phone": {
+          "id": "feedback-whats-new-dialog--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => (\n  <Component\n    isOpen\n    appName=\"Web App\"\n    releases={[latest, previous]}\n    onClose={fn()}\n  />\n);",
+          "template": [
+            "const Phone = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": "\n    isOpen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "appName",
+              "text": "\n    appName=\"Web App\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "releases",
+              "text": "\n    releases={[latest, previous]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "appName",
+                "releases",
+                "onClose"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `latest`, `previous` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

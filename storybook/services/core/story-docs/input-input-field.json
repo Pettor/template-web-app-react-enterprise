@@ -1,0 +1,109 @@
+{
+  "components": {
+    "input-input-field": {
+      "id": "input-input-field",
+      "name": "InputFieldWrapper",
+      "path": "../web/src/components/input/input-field/InputField.stories.tsx",
+      "import": "import { EnvelopeIcon } from '@heroicons/react/24/outline';\nimport { InputField } from './InputField';",
+      "stories": {
+        "input-input-field--default": {
+          "id": "input-input-field--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <InputField label=\"Email\" placeholder=\"you@example.com\" />\n);",
+          "template": [
+            "const Default = () => (\n  <InputField",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Email\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"you@example.com\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "input-input-field--with-icon": {
+          "id": "input-input-field--with-icon",
+          "name": "With Icon",
+          "snippet": "const WithIcon = () => (\n  <InputField label=\"Email\" placeholder=\"you@example.com\" withIcon />\n);",
+          "template": [
+            "const WithIcon = () => (\n  <InputField",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Email\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"you@example.com\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "withIcon",
+              "text": " withIcon",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "withIcon"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "input-input-field--without-label": {
+          "id": "input-input-field--without-label",
+          "name": "Without Label",
+          "snippet": "const WithoutLabel = () => <InputField placeholder=\"Type something…\" />;",
+          "template": [
+            "const WithoutLabel = () => <InputField",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Type something…\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placeholder"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

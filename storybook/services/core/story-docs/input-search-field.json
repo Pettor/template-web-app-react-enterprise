@@ -1,0 +1,70 @@
+{
+  "components": {
+    "input-search-field": {
+      "id": "input-search-field",
+      "name": "SearchFieldWrapper",
+      "path": "../web/src/components/input/input-field/SearchField.stories.tsx",
+      "import": "import { SearchField } from './SearchField';",
+      "stories": {
+        "input-search-field--default": {
+          "id": "input-search-field--default",
+          "name": "Default",
+          "snippet": "const Default = () => <SearchField placeholder=\"Search…\" />;",
+          "template": [
+            "const Default = () => <SearchField",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Search…\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placeholder"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "input-search-field--with-value": {
+          "id": "input-search-field--with-value",
+          "name": "With Value",
+          "snippet": "const WithValue = () => (\n  <SearchField placeholder=\"Search…\" initialValue=\"invoice\" />\n);",
+          "template": [
+            "const WithValue = () => (\n  <SearchField",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Search…\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "initialValue",
+              "text": " initialValue=\"invoice\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placeholder",
+                "initialValue"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

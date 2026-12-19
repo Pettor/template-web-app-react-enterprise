@@ -1,0 +1,21 @@
+{
+  "components": {
+    "feedback-pwa-offline": {
+      "id": "feedback-pwa-offline",
+      "name": "PWAOffline",
+      "path": "../web/src/components/feedback/pwa-offline-dialog/PwaOfflineDialog.stories.tsx",
+      "import": "import { Button } from '@heroui/react';",
+      "stories": {
+        "feedback-pwa-offline--offline-dialog": {
+          "id": "feedback-pwa-offline--offline-dialog",
+          "name": "Offline Dialog",
+          "snippet": "const OfflineDialog = () => {\n  const intl = useIntl();\n  return (\n    <Button\n      onPress={() => {\n        const [msg, opts] = PwaOfflineDialogProps(intl, () => console.log(\"onClose\"));\n        toast(msg, opts);\n      }}\n    >\n      Show Toast\n    </Button>\n  );\n};",
+          "template": [
+            "const OfflineDialog = () => {\n  const intl = useIntl();\n  return (\n    <Button\n      onPress={() => {\n        const [msg, opts] = PwaOfflineDialogProps(intl, () => console.log(\"onClose\"));\n        toast(msg, opts);\n      }}\n    >\n      Show Toast\n    </Button>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

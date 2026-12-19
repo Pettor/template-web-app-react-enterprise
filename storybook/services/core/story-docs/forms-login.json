@@ -1,0 +1,243 @@
+{
+  "components": {
+    "forms-login": {
+      "id": "forms-login",
+      "name": "Component",
+      "path": "../web/src/components/forms/login/LoginForm.stories.tsx",
+      "import": "import { LoginForm as Component } from './LoginForm';",
+      "stories": {
+        "forms-login--standard": {
+          "id": "forms-login--standard",
+          "name": "Standard",
+          "snippet": "const Standard = () => (\n  <Component\n    loading={false}\n    onForgotPassword={() => console.log(\"handleForgotPassword\")}\n    onSignUp={() => console.log(\"handleSignUp\")}\n    onSubmit={() => console.log(\"onSubmit\")}\n  />\n);",
+          "template": [
+            "const Standard = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n    loading={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onForgotPassword",
+              "text": "\n    onForgotPassword={() => console.log(\"handleForgotPassword\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSignUp",
+              "text": "\n    onSignUp={() => console.log(\"handleSignUp\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": "\n    onSubmit={() => console.log(\"onSubmit\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "loading",
+                "onForgotPassword",
+                "onSignUp",
+                "onSubmit"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-login--success": {
+          "id": "forms-login--success",
+          "name": "Success",
+          "snippet": "const Success = () => (\n  <Component\n    loading={false}\n    onForgotPassword={() => console.log(\"handleForgotPassword\")}\n    onSignUp={() => console.log(\"handleSignUp\")}\n    onSubmit={() => console.log(\"onSubmit\")}\n  />\n);",
+          "template": [
+            "const Success = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n    loading={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onForgotPassword",
+              "text": "\n    onForgotPassword={() => console.log(\"handleForgotPassword\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSignUp",
+              "text": "\n    onSignUp={() => console.log(\"handleSignUp\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": "\n    onSubmit={() => console.log(\"onSubmit\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "loading",
+                "onForgotPassword",
+                "onSignUp",
+                "onSubmit"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-login--email-missing": {
+          "id": "forms-login--email-missing",
+          "name": "Email Missing",
+          "snippet": "const EmailMissing = () => (\n  <Component\n    loading={false}\n    onForgotPassword={() => console.log(\"handleForgotPassword\")}\n    onSignUp={() => console.log(\"handleSignUp\")}\n    onSubmit={() => console.log(\"onSubmit\")}\n  />\n);",
+          "template": [
+            "const EmailMissing = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n    loading={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onForgotPassword",
+              "text": "\n    onForgotPassword={() => console.log(\"handleForgotPassword\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSignUp",
+              "text": "\n    onSignUp={() => console.log(\"handleSignUp\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": "\n    onSubmit={() => console.log(\"onSubmit\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "loading",
+                "onForgotPassword",
+                "onSignUp",
+                "onSubmit"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-login--email-invalid": {
+          "id": "forms-login--email-invalid",
+          "name": "Email Invalid",
+          "snippet": "const EmailInvalid = () => (\n  <Component\n    loading={false}\n    onForgotPassword={() => console.log(\"handleForgotPassword\")}\n    onSignUp={() => console.log(\"handleSignUp\")}\n    onSubmit={() => console.log(\"onSubmit\")}\n  />\n);",
+          "template": [
+            "const EmailInvalid = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n    loading={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onForgotPassword",
+              "text": "\n    onForgotPassword={() => console.log(\"handleForgotPassword\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSignUp",
+              "text": "\n    onSignUp={() => console.log(\"handleSignUp\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": "\n    onSubmit={() => console.log(\"onSubmit\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "loading",
+                "onForgotPassword",
+                "onSignUp",
+                "onSubmit"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-login--password-missing": {
+          "id": "forms-login--password-missing",
+          "name": "Password Missing",
+          "snippet": "const PasswordMissing = () => (\n  <Component\n    loading={false}\n    onForgotPassword={() => console.log(\"handleForgotPassword\")}\n    onSignUp={() => console.log(\"handleSignUp\")}\n    onSubmit={() => console.log(\"onSubmit\")}\n  />\n);",
+          "template": [
+            "const PasswordMissing = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n    loading={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onForgotPassword",
+              "text": "\n    onForgotPassword={() => console.log(\"handleForgotPassword\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSignUp",
+              "text": "\n    onSignUp={() => console.log(\"handleSignUp\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSubmit",
+              "text": "\n    onSubmit={() => console.log(\"onSubmit\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "loading",
+                "onForgotPassword",
+                "onSignUp",
+                "onSubmit"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

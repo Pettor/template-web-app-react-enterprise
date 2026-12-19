@@ -1,0 +1,91 @@
+{
+  "components": {
+    "views-login": {
+      "id": "views-login",
+      "name": "Component",
+      "path": "../web/src/views/login/LoginView.stories.tsx",
+      "import": "import { LoginView as Component } from './LoginView';",
+      "stories": {
+        "views-login--fullscreen": {
+          "id": "views-login--fullscreen",
+          "name": "Fullscreen",
+          "snippet": "const Fullscreen = () => (\n  <Component\n    appName=\"My App\"\n    loginForm={{\n      loading: false,\n      onForgotPassword: () => console.log(\"handleForgotPassword\"),\n      onSignUp: () => console.log(\"handleSignUp\"),\n      onSubmit: () => console.log(\"onSubmit\"),\n    }}\n    onSettings={() => console.log(\"onSettings\")}\n  />\n);",
+          "template": [
+            "const Fullscreen = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "appName",
+              "text": "\n    appName=\"My App\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "loginForm",
+              "text": "\n    loginForm={{\n      loading: false,\n      onForgotPassword: () => console.log(\"handleForgotPassword\"),\n      onSignUp: () => console.log(\"handleSignUp\"),\n      onSubmit: () => console.log(\"onSubmit\"),\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSettings",
+              "text": "\n    onSettings={() => console.log(\"onSettings\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "appName",
+                "loginForm",
+                "onSettings"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "views-login--phone": {
+          "id": "views-login--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => (\n  <Component\n    appName=\"My App\"\n    loginForm={{\n      loading: false,\n      onForgotPassword: () => console.log(\"handleForgotPassword\"),\n      onSignUp: () => console.log(\"handleSignUp\"),\n      onSubmit: () => console.log(\"onSubmit\"),\n    }}\n    onSettings={() => console.log(\"onSettings\")}\n  />\n);",
+          "template": [
+            "const Phone = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "appName",
+              "text": "\n    appName=\"My App\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "loginForm",
+              "text": "\n    loginForm={{\n      loading: false,\n      onForgotPassword: () => console.log(\"handleForgotPassword\"),\n      onSignUp: () => console.log(\"handleSignUp\"),\n      onSubmit: () => console.log(\"onSubmit\"),\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSettings",
+              "text": "\n    onSettings={() => console.log(\"onSettings\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "appName",
+                "loginForm",
+                "onSettings"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

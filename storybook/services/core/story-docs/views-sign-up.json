@@ -1,0 +1,91 @@
+{
+  "components": {
+    "views-sign-up": {
+      "id": "views-sign-up",
+      "name": "Component",
+      "path": "../web/src/views/sign-up/SignUpView.stories.tsx",
+      "import": "import { SignUpView as Component } from './SignUpView';",
+      "stories": {
+        "views-sign-up--fullscreen": {
+          "id": "views-sign-up--fullscreen",
+          "name": "Fullscreen",
+          "snippet": "const Fullscreen = () => (\n  <Component\n    appName=\"My App\"\n    signUpForm={{\n      loading: false,\n      onSubmit: () => console.log(\"onSubmit\"),\n    }}\n    onBack={() => console.log(\"onBack\")}\n  />\n);",
+          "template": [
+            "const Fullscreen = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "appName",
+              "text": "\n    appName=\"My App\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "signUpForm",
+              "text": "\n    signUpForm={{\n      loading: false,\n      onSubmit: () => console.log(\"onSubmit\"),\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onBack",
+              "text": "\n    onBack={() => console.log(\"onBack\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "appName",
+                "signUpForm",
+                "onBack"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "views-sign-up--phone": {
+          "id": "views-sign-up--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => (\n  <Component\n    appName=\"My App\"\n    signUpForm={{\n      loading: false,\n      onSubmit: () => console.log(\"onSubmit\"),\n    }}\n    onBack={() => console.log(\"onBack\")}\n  />\n);",
+          "template": [
+            "const Phone = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "appName",
+              "text": "\n    appName=\"My App\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "signUpForm",
+              "text": "\n    signUpForm={{\n      loading: false,\n      onSubmit: () => console.log(\"onSubmit\"),\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onBack",
+              "text": "\n    onBack={() => console.log(\"onBack\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "appName",
+                "signUpForm",
+                "onBack"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
