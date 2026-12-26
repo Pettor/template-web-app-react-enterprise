@@ -1,0 +1,149 @@
+{
+  "components": {
+    "views-login": {
+      "id": "views-login",
+      "path": "../web/src/views/login/LoginView.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "LoginView",
+        "exportName": "LoginView",
+        "filePath": "../web/src/views/login/LoginView.tsx",
+        "props": {
+          "appName": {
+            "name": "appName",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LoginViewProps",
+              "fileName": "../web/src/views/login/LoginView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoginViewProps",
+                "fileName": "../web/src/views/login/LoginView.tsx"
+              }
+            ]
+          },
+          "loginForm": {
+            "name": "loginForm",
+            "required": true,
+            "type": {
+              "name": "LoginFormProps"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LoginViewProps",
+              "fileName": "../web/src/views/login/LoginView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoginViewProps",
+                "fileName": "../web/src/views/login/LoginView.tsx"
+              }
+            ]
+          },
+          "error": {
+            "name": "error",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LoginViewProps",
+              "fileName": "../web/src/views/login/LoginView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoginViewProps",
+                "fileName": "../web/src/views/login/LoginView.tsx"
+              }
+            ]
+          },
+          "onSettings": {
+            "name": "onSettings",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LoginViewProps",
+              "fileName": "../web/src/views/login/LoginView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoginViewProps",
+                "fileName": "../web/src/views/login/LoginView.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "appName": {
+          "name": "appName",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "loginForm": {
+          "name": "loginForm",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "LoginFormProps"
+          },
+          "table": {
+            "type": {
+              "summary": "LoginFormProps"
+            }
+          }
+        },
+        "error": {
+          "name": "error",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onSettings": {
+          "name": "onSettings",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

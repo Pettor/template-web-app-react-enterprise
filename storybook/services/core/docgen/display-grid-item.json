@@ -1,0 +1,115 @@
+{
+  "components": {
+    "display-grid-item": {
+      "id": "display-grid-item",
+      "path": "../web/src/components/display/grid-item/GridItem.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "GridItem",
+        "exportName": "GridItem",
+        "filePath": "../web/src/components/display/grid-item/GridItem.tsx",
+        "props": {
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GridItemProps",
+              "fileName": "../web/src/components/display/grid-item/GridItem.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GridItemProps",
+                "fileName": "../web/src/components/display/grid-item/GridItem.tsx"
+              }
+            ]
+          },
+          "imageSrc": {
+            "name": "imageSrc",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GridItemProps",
+              "fileName": "../web/src/components/display/grid-item/GridItem.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GridItemProps",
+                "fileName": "../web/src/components/display/grid-item/GridItem.tsx"
+              }
+            ]
+          },
+          "description": {
+            "name": "description",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GridItemProps",
+              "fileName": "../web/src/components/display/grid-item/GridItem.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GridItemProps",
+                "fileName": "../web/src/components/display/grid-item/GridItem.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "imageSrc": {
+          "name": "imageSrc",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "description": {
+          "name": "description",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

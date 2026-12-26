@@ -1,0 +1,173 @@
+{
+  "components": {
+    "actions-theme-selector": {
+      "id": "actions-theme-selector",
+      "name": "Component",
+      "path": "../web/src/components/actions/theme-selector/ThemeSelector.stories.tsx",
+      "import": "import { ThemeSelector as Component } from './ThemeSelector';",
+      "stories": {
+        "actions-theme-selector--auto": {
+          "id": "actions-theme-selector--auto",
+          "name": "Auto",
+          "snippet": "const Auto = () => (\n  <Component mode=\"auto\" onSelect={(mode) => console.log(\"Selected:\", mode)} />\n);",
+          "template": [
+            "const Auto = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "mode",
+              "text": " mode=\"auto\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSelect",
+              "text": " onSelect={(mode) => console.log(\"Selected:\", mode)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "mode",
+                "onSelect"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "actions-theme-selector--light": {
+          "id": "actions-theme-selector--light",
+          "name": "Light",
+          "snippet": "const Light = () => (\n  <Component mode=\"light\" onSelect={(mode) => console.log(\"Selected:\", mode)} />\n);",
+          "template": [
+            "const Light = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "mode",
+              "text": " mode=\"light\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSelect",
+              "text": " onSelect={(mode) => console.log(\"Selected:\", mode)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "mode",
+                "onSelect"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "actions-theme-selector--dark": {
+          "id": "actions-theme-selector--dark",
+          "name": "Dark",
+          "snippet": "const Dark = () => (\n  <Component mode=\"dark\" onSelect={(mode) => console.log(\"Selected:\", mode)} />\n);",
+          "template": [
+            "const Dark = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "mode",
+              "text": " mode=\"dark\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSelect",
+              "text": " onSelect={(mode) => console.log(\"Selected:\", mode)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "mode",
+                "onSelect"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "actions-theme-selector--select-light": {
+          "id": "actions-theme-selector--select-light",
+          "name": "Select Light",
+          "snippet": "const SelectLight = () => (\n  <Component mode=\"auto\" onSelect={(mode) => console.log(\"Selected:\", mode)} />\n);",
+          "template": [
+            "const SelectLight = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "mode",
+              "text": " mode=\"auto\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSelect",
+              "text": " onSelect={(mode) => console.log(\"Selected:\", mode)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "mode",
+                "onSelect"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "actions-theme-selector--select-dark": {
+          "id": "actions-theme-selector--select-dark",
+          "name": "Select Dark",
+          "snippet": "const SelectDark = () => (\n  <Component mode=\"light\" onSelect={(mode) => console.log(\"Selected:\", mode)} />\n);",
+          "template": [
+            "const SelectDark = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "mode",
+              "text": " mode=\"light\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onSelect",
+              "text": " onSelect={(mode) => console.log(\"Selected:\", mode)}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "mode",
+                "onSelect"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,30 @@
+{
+  "components": {
+    "core-route-loading": {
+      "id": "core-route-loading",
+      "name": "Component",
+      "path": "../web/src/core/routes/logic/RouteLoading.stories.tsx",
+      "import": "import { RouteLoading as Component } from './RouteLoading';",
+      "stories": {
+        "core-route-loading--default": {
+          "id": "core-route-loading--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Component />;",
+          "template": [
+            "const Default = () => <Component",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

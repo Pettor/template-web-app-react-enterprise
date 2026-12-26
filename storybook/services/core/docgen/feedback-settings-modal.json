@@ -1,0 +1,331 @@
+{
+  "components": {
+    "feedback-settings-modal": {
+      "id": "feedback-settings-modal",
+      "path": "../web/src/components/feedback/settings-modal/SettingsModal.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SettingsModal",
+        "exportName": "SettingsModal",
+        "filePath": "../web/src/components/feedback/settings-modal/SettingsModal.tsx",
+        "props": {
+          "isOpen": {
+            "name": "isOpen",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SettingsModalProps",
+              "fileName": "../web/src/components/feedback/settings-modal/SettingsModal.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SettingsModalProps",
+                "fileName": "../web/src/components/feedback/settings-modal/SettingsModal.tsx"
+              }
+            ]
+          },
+          "sections": {
+            "name": "sections",
+            "required": true,
+            "type": {
+              "name": "SettingsSection[]",
+              "element": {
+                "name": "enum",
+                "raw": "\"about\" | \"account\" | \"appearance\" | \"sync\"",
+                "value": [
+                  {
+                    "value": "\"about\""
+                  },
+                  {
+                    "value": "\"account\""
+                  },
+                  {
+                    "value": "\"appearance\""
+                  },
+                  {
+                    "value": "\"sync\""
+                  }
+                ]
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SettingsModalProps",
+              "fileName": "../web/src/components/feedback/settings-modal/SettingsModal.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SettingsModalProps",
+                "fileName": "../web/src/components/feedback/settings-modal/SettingsModal.tsx"
+              }
+            ]
+          },
+          "initialSection": {
+            "name": "initialSection",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"account\" | \"appearance\" | \"sync\" | \"about\"",
+              "value": [
+                {
+                  "value": "\"account\""
+                },
+                {
+                  "value": "\"appearance\""
+                },
+                {
+                  "value": "\"sync\""
+                },
+                {
+                  "value": "\"about\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SettingsModalProps",
+              "fileName": "../web/src/components/feedback/settings-modal/SettingsModal.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SettingsModalProps",
+                "fileName": "../web/src/components/feedback/settings-modal/SettingsModal.tsx"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SettingsModalProps",
+              "fileName": "../web/src/components/feedback/settings-modal/SettingsModal.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SettingsModalProps",
+                "fileName": "../web/src/components/feedback/settings-modal/SettingsModal.tsx"
+              }
+            ]
+          },
+          "account": {
+            "name": "account",
+            "required": false,
+            "type": {
+              "name": "SettingsAccountSectionProps"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SettingsModalProps",
+              "fileName": "../web/src/components/feedback/settings-modal/SettingsModal.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SettingsModalProps",
+                "fileName": "../web/src/components/feedback/settings-modal/SettingsModal.tsx"
+              }
+            ]
+          },
+          "appearance": {
+            "name": "appearance",
+            "required": true,
+            "type": {
+              "name": "SettingsAppearanceSectionProps"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SettingsModalProps",
+              "fileName": "../web/src/components/feedback/settings-modal/SettingsModal.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SettingsModalProps",
+                "fileName": "../web/src/components/feedback/settings-modal/SettingsModal.tsx"
+              }
+            ]
+          },
+          "sync": {
+            "name": "sync",
+            "required": false,
+            "type": {
+              "name": "SettingsSyncSectionProps"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SettingsModalProps",
+              "fileName": "../web/src/components/feedback/settings-modal/SettingsModal.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SettingsModalProps",
+                "fileName": "../web/src/components/feedback/settings-modal/SettingsModal.tsx"
+              }
+            ]
+          },
+          "aboutDetails": {
+            "name": "aboutDetails",
+            "required": true,
+            "type": {
+              "name": "SettingsAboutSectionProps"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SettingsModalProps",
+              "fileName": "../web/src/components/feedback/settings-modal/SettingsModal.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SettingsModalProps",
+                "fileName": "../web/src/components/feedback/settings-modal/SettingsModal.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "isOpen": {
+          "name": "isOpen",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "sections": {
+          "name": "sections",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "SettingsSection[]",
+            "name": "array",
+            "value": {
+              "raw": "\"about\" | \"account\" | \"appearance\" | \"sync\"",
+              "name": "enum",
+              "value": [
+                "about",
+                "account",
+                "appearance",
+                "sync"
+              ]
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "SettingsSection[]"
+            }
+          }
+        },
+        "initialSection": {
+          "name": "initialSection",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"account\" | \"appearance\" | \"sync\" | \"about\"",
+            "name": "enum",
+            "value": [
+              "account",
+              "appearance",
+              "sync",
+              "about"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"account\" | \"appearance\" | \"sync\" | \"about\""
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "account": {
+          "name": "account",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "SettingsAccountSectionProps"
+          },
+          "table": {
+            "type": {
+              "summary": "SettingsAccountSectionProps"
+            }
+          }
+        },
+        "appearance": {
+          "name": "appearance",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "SettingsAppearanceSectionProps"
+          },
+          "table": {
+            "type": {
+              "summary": "SettingsAppearanceSectionProps"
+            }
+          }
+        },
+        "sync": {
+          "name": "sync",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "SettingsSyncSectionProps"
+          },
+          "table": {
+            "type": {
+              "summary": "SettingsSyncSectionProps"
+            }
+          }
+        },
+        "aboutDetails": {
+          "name": "aboutDetails",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "SettingsAboutSectionProps"
+          },
+          "table": {
+            "type": {
+              "summary": "SettingsAboutSectionProps"
+            }
+          }
+        }
+      }
+    }
+  }
+}

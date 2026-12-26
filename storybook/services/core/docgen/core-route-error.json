@@ -1,0 +1,52 @@
+{
+  "components": {
+    "core-route-error": {
+      "id": "core-route-error",
+      "path": "../web/src/core/routes/logic/RouteError.stories.tsx",
+      "name": "RouteError",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "RouteError",
+        "exportName": "RouteError",
+        "filePath": "../web/src/core/routes/logic/RouteError.tsx",
+        "props": {
+          "error": {
+            "name": "error",
+            "required": false,
+            "type": {
+              "name": "unknown"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "RouteErrorProps",
+              "fileName": "../web/src/core/routes/logic/RouteError.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RouteErrorProps",
+                "fileName": "../web/src/core/routes/logic/RouteError.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "error": {
+          "name": "error",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "unknown"
+          },
+          "table": {
+            "type": {
+              "summary": "unknown"
+            }
+          }
+        }
+      }
+    }
+  }
+}

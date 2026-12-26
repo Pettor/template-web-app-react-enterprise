@@ -1,0 +1,182 @@
+{
+  "components": {
+    "forms-login": {
+      "id": "forms-login",
+      "path": "../web/src/components/forms/login/LoginForm.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "LoginForm",
+        "exportName": "LoginForm",
+        "filePath": "../web/src/components/forms/login/LoginForm.tsx",
+        "props": {
+          "loading": {
+            "name": "loading",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LoginFormProps",
+              "fileName": "../web/src/components/forms/login/LoginForm.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoginFormProps",
+                "fileName": "../web/src/components/forms/login/LoginForm.tsx"
+              }
+            ]
+          },
+          "error": {
+            "name": "error",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LoginFormProps",
+              "fileName": "../web/src/components/forms/login/LoginForm.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoginFormProps",
+                "fileName": "../web/src/components/forms/login/LoginForm.tsx"
+              }
+            ]
+          },
+          "onForgotPassword": {
+            "name": "onForgotPassword",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LoginFormProps",
+              "fileName": "../web/src/components/forms/login/LoginForm.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoginFormProps",
+                "fileName": "../web/src/components/forms/login/LoginForm.tsx"
+              }
+            ]
+          },
+          "onSignUp": {
+            "name": "onSignUp",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LoginFormProps",
+              "fileName": "../web/src/components/forms/login/LoginForm.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoginFormProps",
+                "fileName": "../web/src/components/forms/login/LoginForm.tsx"
+              }
+            ]
+          },
+          "onSubmit": {
+            "name": "onSubmit",
+            "required": true,
+            "type": {
+              "name": "(data: FormLogin) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "LoginFormProps",
+              "fileName": "../web/src/components/forms/login/LoginForm.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LoginFormProps",
+                "fileName": "../web/src/components/forms/login/LoginForm.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "loading": {
+          "name": "loading",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "error": {
+          "name": "error",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onForgotPassword": {
+          "name": "onForgotPassword",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onSignUp": {
+          "name": "onSignUp",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onSubmit": {
+          "name": "onSubmit",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(data: FormLogin) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(data: FormLogin) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

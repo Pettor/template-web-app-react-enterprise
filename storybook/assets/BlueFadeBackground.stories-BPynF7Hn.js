@@ -1,0 +1,5 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{B as t,z as n}from"./iframe-DFoxbZlu.js";import{n as r,t as i}from"./BlueFadeBackground-6EJ2jOoQ.js";var a,o,s,c,l;function u(){return(u=e((()=>{n(),r(),t(),{expect:a}=__STORYBOOK_MODULE_TEST__,o={component:i,title:`Shared/Layout/Background/Blue Fade`,tags:[`autodocs`],parameters:{layout:`fullscreen`}},s={},c={play:async({canvasElement:e})=>{await a(e.querySelector(`div`)).toBeInTheDocument()}},l=[`Default`,`Interaction`],s.parameters={...s.parameters,docs:{...s.parameters?.docs,source:{originalSource:`{}`,...s.parameters?.docs?.source}}},c.parameters={...c.parameters,docs:{...c.parameters?.docs,source:{originalSource:`{
+  play: async ({ canvasElement }) => {
+    await expect(canvasElement.querySelector("div")).toBeInTheDocument();
+  },
+}`,...c.parameters?.docs?.source}}}})))()}u();export{s as Default,c as Interaction,l as __namedExportsOrder,o as default};

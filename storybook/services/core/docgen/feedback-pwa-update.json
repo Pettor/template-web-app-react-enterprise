@@ -1,0 +1,14 @@
+{
+  "components": {
+    "feedback-pwa-update": {
+      "id": "feedback-pwa-update",
+      "path": "../web/src/components/feedback/pwa-update-dialog/PwaUpdateDialog.stories.tsx",
+      "name": "PWAUpdate",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\n../web/src/components/feedback/pwa-update-dialog/PwaUpdateDialog.stories.tsx: (8:0)\n> 8 | const meta = {\n    | ^\n\n../web/src/components/feedback/pwa-update-dialog/PwaUpdateDialog.stories.tsx:\nimport { Button, toast } from \"@heroui/react\";\nimport { CommonDecorator, ToastDecorator } from \"@package/storybook\";\nimport type { StoryObj } from \"@storybook/react-vite\";\nimport { useIntl } from \"react-intl\";\nimport { expect, within } from \"storybook/test\";\nimport { PwaUpdateDialogProps } from \"./PwaUpdateDialog\";\n\nconst meta = {\n  title: \"Feedback/PWA Update\",\n  decorators: [CommonDecorator, ToastDecorator],\n};\n\nexport default meta;\ntype Story = StoryObj<typeof meta>;\n\nexport const UpdateDialog: Story = {\n  render: () => {\n    const intl = useIntl();\n    return (\n      <Button\n        onPress={() => {\n          const [msg, opts] = PwaUpdateDialogProps(\n            intl,\n            \"App\",\n            () => console.log(\"onClose\"),\n            () => console.log(\"onUpdate\")\n          );\n          toast(msg, opts);\n        }}\n      >\n        Show Toast\n      </Button>\n    );\n  },\n  play: async ({ canvas, userEvent }) => {\n    await userEvent.click(canvas.getByRole(\"button\", { name: \"Show Toast\" }));\n\n    const body = within(document.body);\n    await expect(await body.findByText(/A new version of App is available/i)).toBeInTheDocument();\n    await expect(await body.findByRole(\"button\", { name: /update/i })).toBeInTheDocument();\n  },\n};\n"
+      }
+    }
+  }
+}

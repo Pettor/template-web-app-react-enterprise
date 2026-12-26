@@ -1,0 +1,102 @@
+{
+  "components": {
+    "actions-theme-selector": {
+      "id": "actions-theme-selector",
+      "path": "../web/src/components/actions/theme-selector/ThemeSelector.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ThemeSelector",
+        "exportName": "ThemeSelector",
+        "filePath": "../web/src/components/actions/theme-selector/ThemeSelector.tsx",
+        "props": {
+          "mode": {
+            "name": "mode",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"light\" | \"dark\" | \"auto\"",
+              "value": [
+                {
+                  "value": "\"light\""
+                },
+                {
+                  "value": "\"dark\""
+                },
+                {
+                  "value": "\"auto\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ThemeSelectorProps",
+              "fileName": "../web/src/components/actions/theme-selector/ThemeSelector.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ThemeSelectorProps",
+                "fileName": "../web/src/components/actions/theme-selector/ThemeSelector.tsx"
+              }
+            ]
+          },
+          "onSelect": {
+            "name": "onSelect",
+            "required": true,
+            "type": {
+              "name": "(mode: ThemeMode) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ThemeSelectorProps",
+              "fileName": "../web/src/components/actions/theme-selector/ThemeSelector.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ThemeSelectorProps",
+                "fileName": "../web/src/components/actions/theme-selector/ThemeSelector.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "mode": {
+          "name": "mode",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"light\" | \"dark\" | \"auto\"",
+            "name": "enum",
+            "value": [
+              "light",
+              "dark",
+              "auto"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"light\" | \"dark\" | \"auto\""
+            }
+          }
+        },
+        "onSelect": {
+          "name": "onSelect",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(mode: ThemeMode) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(mode: ThemeMode) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

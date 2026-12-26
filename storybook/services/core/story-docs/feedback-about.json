@@ -1,0 +1,52 @@
+{
+  "components": {
+    "feedback-about": {
+      "id": "feedback-about",
+      "name": "Component",
+      "path": "../web/src/components/feedback/about-details/AboutDetails.stories.tsx",
+      "import": "import { AboutDetails as Component } from './AboutDetails';",
+      "stories": {
+        "feedback-about--details": {
+          "id": "feedback-about--details",
+          "name": "Details",
+          "snippet": "const Details = () => (\n  <Component appName=\"My App\" appVersion=\"1.0.0\" serverVersion=\"1.0.0\" />\n);",
+          "template": [
+            "const Details = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "appName",
+              "text": " appName=\"My App\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "appVersion",
+              "text": " appVersion=\"1.0.0\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "serverVersion",
+              "text": " serverVersion=\"1.0.0\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "appName",
+                "appVersion",
+                "serverVersion"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

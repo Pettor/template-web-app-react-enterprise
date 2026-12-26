@@ -1,0 +1,17 @@
+{
+  "components": {
+    "views-home": {
+      "id": "views-home",
+      "path": "../web/src/views/home/HomeView.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "HomeView",
+        "exportName": "HomeView",
+        "filePath": "../web/src/views/home/HomeView.tsx",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}
