@@ -100,7 +100,7 @@ catalogs:
   state:
     jotai: 3.1.0
     jotai-effect: 2.4.3
-    immer: 11.2.14
+    immer: 11.2.15
   validation:
     '@hookform/resolvers': 7.0.22
     zod: 4.6.7
