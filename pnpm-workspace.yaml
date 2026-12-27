@@ -94,9 +94,9 @@ catalogs:
     '@heroui/react': 3.2.9
     '@heroicons/react': 2.2.0
     '@fontsource/rubik': 5.3.1
-    framer-motion: 15.0.2
+    framer-motion: 15.0.3
     clsx: 2.1.1
-    react-intl: 12.2.3
+    react-intl: 13.0.0
   state:
     jotai: 3.1.0
     jotai-effect: 2.4.3
