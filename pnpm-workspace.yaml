@@ -98,9 +98,9 @@ catalogs:
     clsx: 2.1.1
     react-intl: 13.0.0
   state:
-    jotai: 3.1.0
+    jotai: 3.1.1
     jotai-effect: 2.4.3
-    immer: 11.2.15
+    immer: 11.2.26
   validation:
     '@hookform/resolvers': 7.0.29
     zod: 4.6.7
