@@ -1,0 +1,173 @@
+{
+  "components": {
+    "display-sync-status-card": {
+      "id": "display-sync-status-card",
+      "path": "../web/src/components/display/sync-status/SyncStatusCard.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SyncStatusCard",
+        "exportName": "SyncStatusCard",
+        "filePath": "../web/src/components/display/sync-status/SyncStatusCard.tsx",
+        "props": {
+          "status": {
+            "name": "status",
+            "required": true,
+            "type": {
+              "name": "SyncStatus"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SyncStatusCardProps",
+              "fileName": "../web/src/components/display/sync-status/SyncStatusCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SyncStatusCardProps",
+                "fileName": "../web/src/components/display/sync-status/SyncStatusCard.tsx"
+              }
+            ]
+          },
+          "onPress": {
+            "name": "onPress",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Opens the sync settings.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SyncStatusCardProps",
+              "fileName": "../web/src/components/display/sync-status/SyncStatusCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SyncStatusCardProps",
+                "fileName": "../web/src/components/display/sync-status/SyncStatusCard.tsx"
+              }
+            ]
+          },
+          "now": {
+            "name": "now",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Rendered at this time; injected so stories are stable.",
+            "defaultValue": {
+              "value": "Date.now()"
+            },
+            "parent": {
+              "name": "SyncStatusCardProps",
+              "fileName": "../web/src/components/display/sync-status/SyncStatusCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SyncStatusCardProps",
+                "fileName": "../web/src/components/display/sync-status/SyncStatusCard.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"card\" | \"icon\"",
+              "value": [
+                {
+                  "value": "\"card\""
+                },
+                {
+                  "value": "\"icon\""
+                }
+              ]
+            },
+            "description": "`icon` is a square button for toolbars, with the status in a tooltip.",
+            "defaultValue": {
+              "value": "\"card\""
+            },
+            "parent": {
+              "name": "SyncStatusCardProps",
+              "fileName": "../web/src/components/display/sync-status/SyncStatusCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SyncStatusCardProps",
+                "fileName": "../web/src/components/display/sync-status/SyncStatusCard.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "status": {
+          "name": "status",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "SyncStatus"
+          },
+          "table": {
+            "type": {
+              "summary": "SyncStatus"
+            }
+          }
+        },
+        "onPress": {
+          "name": "onPress",
+          "description": "Opens the sync settings.",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "now": {
+          "name": "now",
+          "description": "Rendered at this time; injected so stories are stable.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "Date.now()"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "`icon` is a square button for toolbars, with the status in a tooltip.",
+          "type": {
+            "required": false,
+            "raw": "\"card\" | \"icon\"",
+            "name": "enum",
+            "value": [
+              "card",
+              "icon"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"card\" | \"icon\""
+            },
+            "defaultValue": {
+              "summary": "\"card\""
+            }
+          }
+        }
+      }
+    }
+  }
+}

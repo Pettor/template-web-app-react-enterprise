@@ -1,0 +1,156 @@
+{
+  "components": {
+    "feedback-whats-new-dialog": {
+      "id": "feedback-whats-new-dialog",
+      "path": "../web/src/components/feedback/whats-new-dialog/WhatsNewDialog.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "WhatsNewDialog",
+        "exportName": "WhatsNewDialog",
+        "filePath": "../web/src/components/feedback/whats-new-dialog/WhatsNewDialog.tsx",
+        "props": {
+          "isOpen": {
+            "name": "isOpen",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "WhatsNewDialogProps",
+              "fileName": "../web/src/components/feedback/whats-new-dialog/WhatsNewDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "WhatsNewDialogProps",
+                "fileName": "../web/src/components/feedback/whats-new-dialog/WhatsNewDialog.tsx"
+              }
+            ]
+          },
+          "appName": {
+            "name": "appName",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "WhatsNewDialogProps",
+              "fileName": "../web/src/components/feedback/whats-new-dialog/WhatsNewDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "WhatsNewDialogProps",
+                "fileName": "../web/src/components/feedback/whats-new-dialog/WhatsNewDialog.tsx"
+              }
+            ]
+          },
+          "releases": {
+            "name": "releases",
+            "required": true,
+            "type": {
+              "name": "WhatsNewRelease[]",
+              "element": {
+                "name": "WhatsNewRelease"
+              }
+            },
+            "description": "Newest first.",
+            "defaultValue": null,
+            "parent": {
+              "name": "WhatsNewDialogProps",
+              "fileName": "../web/src/components/feedback/whats-new-dialog/WhatsNewDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "WhatsNewDialogProps",
+                "fileName": "../web/src/components/feedback/whats-new-dialog/WhatsNewDialog.tsx"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "WhatsNewDialogProps",
+              "fileName": "../web/src/components/feedback/whats-new-dialog/WhatsNewDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "WhatsNewDialogProps",
+                "fileName": "../web/src/components/feedback/whats-new-dialog/WhatsNewDialog.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "isOpen": {
+          "name": "isOpen",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "appName": {
+          "name": "appName",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "releases": {
+          "name": "releases",
+          "description": "Newest first.",
+          "type": {
+            "required": true,
+            "raw": "WhatsNewRelease[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "WhatsNewRelease"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "WhatsNewRelease[]"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

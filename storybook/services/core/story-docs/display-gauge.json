@@ -1,0 +1,222 @@
+{
+  "components": {
+    "display-gauge": {
+      "id": "display-gauge",
+      "name": "Component",
+      "path": "../web/src/components/display/gauge/Gauge.stories.tsx",
+      "import": "import { Gauge as Component } from './Gauge';",
+      "stories": {
+        "display-gauge--default": {
+          "id": "display-gauge--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Component value={1280} total={2350} subLabel=\"active rate\" />\n);",
+          "template": [
+            "const Default = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={1280}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "total",
+              "text": " total={2350}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "subLabel",
+              "text": " subLabel=\"active rate\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "total",
+                "subLabel"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "display-gauge--high": {
+          "id": "display-gauge--high",
+          "name": "High",
+          "snippet": "const High = () => (\n  <Component value={2100} total={2350} subLabel=\"completion\" />\n);",
+          "template": [
+            "const High = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={2100}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "total",
+              "text": " total={2350}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "subLabel",
+              "text": " subLabel=\"completion\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "total",
+                "subLabel"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "display-gauge--low": {
+          "id": "display-gauge--low",
+          "name": "Low",
+          "snippet": "const Low = () => <Component value={300} total={2350} subLabel=\"conversion\" />;",
+          "template": [
+            "const Low = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={300}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "total",
+              "text": " total={2350}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "subLabel",
+              "text": " subLabel=\"conversion\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "total",
+                "subLabel"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "display-gauge--empty": {
+          "id": "display-gauge--empty",
+          "name": "Empty",
+          "snippet": "const Empty = () => <Component value={0} total={2350} subLabel=\"no data\" />;",
+          "template": [
+            "const Empty = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={0}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "total",
+              "text": " total={2350}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "subLabel",
+              "text": " subLabel=\"no data\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "total",
+                "subLabel"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "display-gauge--small": {
+          "id": "display-gauge--small",
+          "name": "Small",
+          "snippet": "const Small = () => (\n  <Component\n    value={1280}\n    total={2350}\n    subLabel=\"active rate\"\n    size={80}\n    strokeWidth={8}\n  />\n);",
+          "template": [
+            "const Small = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={1280}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "total",
+              "text": "\n    total={2350}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "subLabel",
+              "text": "\n    subLabel=\"active rate\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size={80}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strokeWidth",
+              "text": "\n    strokeWidth={8}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "total",
+                "subLabel",
+                "size",
+                "strokeWidth"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

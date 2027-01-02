@@ -1,0 +1,121 @@
+{
+  "components": {
+    "display-confetti-burst": {
+      "id": "display-confetti-burst",
+      "path": "../web/src/components/display/confetti-burst/ConfettiBurst.stories.tsx",
+      "name": "Component",
+      "description": "A one-shot burst of confetti from the centre of its parent. Renders nothing for reduced motion.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ConfettiBurst",
+        "exportName": "ConfettiBurst",
+        "filePath": "../web/src/components/display/confetti-burst/ConfettiBurst.tsx",
+        "props": {
+          "active": {
+            "name": "active",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Fires a burst every time this turns true.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ConfettiBurstProps",
+              "fileName": "../web/src/components/display/confetti-burst/ConfettiBurst.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ConfettiBurstProps",
+                "fileName": "../web/src/components/display/confetti-burst/ConfettiBurst.tsx"
+              }
+            ]
+          },
+          "pieces": {
+            "name": "pieces",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Number of confetti pieces.",
+            "defaultValue": {
+              "value": "36"
+            },
+            "parent": {
+              "name": "ConfettiBurstProps",
+              "fileName": "../web/src/components/display/confetti-burst/ConfettiBurst.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ConfettiBurstProps",
+                "fileName": "../web/src/components/display/confetti-burst/ConfettiBurst.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Positions the burst; the parent must be `relative`. Defaults to covering the parent.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ConfettiBurstProps",
+              "fileName": "../web/src/components/display/confetti-burst/ConfettiBurst.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ConfettiBurstProps",
+                "fileName": "../web/src/components/display/confetti-burst/ConfettiBurst.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "active": {
+          "name": "active",
+          "description": "Fires a burst every time this turns true.",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "pieces": {
+          "name": "pieces",
+          "description": "Number of confetti pieces.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "36"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Positions the burst; the parent must be `relative`. Defaults to covering the parent.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "components": {
+    "core-route-loading": {
+      "id": "core-route-loading",
+      "path": "../web/src/core/routes/logic/RouteLoading.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "RouteLoading",
+        "exportName": "RouteLoading",
+        "filePath": "../web/src/core/routes/logic/RouteLoading.tsx",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

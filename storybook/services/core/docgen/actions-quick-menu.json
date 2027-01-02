@@ -1,0 +1,118 @@
+{
+  "components": {
+    "actions-quick-menu": {
+      "id": "actions-quick-menu",
+      "path": "../web/src/components/actions/quick-menu/QuickMenu.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "QuickMenu",
+        "exportName": "QuickMenu",
+        "filePath": "../web/src/components/actions/quick-menu/QuickMenu.tsx",
+        "props": {
+          "onSettings": {
+            "name": "onSettings",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "QuickMenuProps",
+              "fileName": "../web/src/components/actions/quick-menu/QuickMenu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "QuickMenuProps",
+                "fileName": "../web/src/components/actions/quick-menu/QuickMenu.tsx"
+              }
+            ]
+          },
+          "onLogout": {
+            "name": "onLogout",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "QuickMenuProps",
+              "fileName": "../web/src/components/actions/quick-menu/QuickMenu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "QuickMenuProps",
+                "fileName": "../web/src/components/actions/quick-menu/QuickMenu.tsx"
+              }
+            ]
+          },
+          "onSearch": {
+            "name": "onSearch",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "QuickMenuProps",
+              "fileName": "../web/src/components/actions/quick-menu/QuickMenu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "QuickMenuProps",
+                "fileName": "../web/src/components/actions/quick-menu/QuickMenu.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "onSettings": {
+          "name": "onSettings",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onLogout": {
+          "name": "onLogout",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onSearch": {
+          "name": "onSearch",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

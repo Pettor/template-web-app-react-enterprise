@@ -1,0 +1,84 @@
+{
+  "components": {
+    "forms-sign-up": {
+      "id": "forms-sign-up",
+      "path": "../web/src/components/forms/sign-up/SignUpForm.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SignUpForm",
+        "exportName": "SignUpForm",
+        "filePath": "../web/src/components/forms/sign-up/SignUpForm.tsx",
+        "props": {
+          "loading": {
+            "name": "loading",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SignUpFormProps",
+              "fileName": "../web/src/components/forms/sign-up/SignUpForm.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SignUpFormProps",
+                "fileName": "../web/src/components/forms/sign-up/SignUpForm.tsx"
+              }
+            ]
+          },
+          "onSubmit": {
+            "name": "onSubmit",
+            "required": true,
+            "type": {
+              "name": "(data: FormSignUp) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SignUpFormProps",
+              "fileName": "../web/src/components/forms/sign-up/SignUpForm.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SignUpFormProps",
+                "fileName": "../web/src/components/forms/sign-up/SignUpForm.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "loading": {
+          "name": "loading",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onSubmit": {
+          "name": "onSubmit",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(data: FormSignUp) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(data: FormSignUp) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

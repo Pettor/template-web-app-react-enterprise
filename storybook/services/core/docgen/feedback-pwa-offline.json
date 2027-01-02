@@ -1,0 +1,14 @@
+{
+  "components": {
+    "feedback-pwa-offline": {
+      "id": "feedback-pwa-offline",
+      "path": "../web/src/components/feedback/pwa-offline-dialog/PwaOfflineDialog.stories.tsx",
+      "name": "PWAOffline",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\n../web/src/components/feedback/pwa-offline-dialog/PwaOfflineDialog.stories.tsx: (8:0)\n> 8 | const meta: Meta = {\n    | ^\n\n../web/src/components/feedback/pwa-offline-dialog/PwaOfflineDialog.stories.tsx:\nimport { toast, Button } from \"@heroui/react\";\nimport { CommonDecorator, ToastDecorator } from \"@package/storybook\";\nimport type { Meta, StoryObj } from \"@storybook/react-vite\";\nimport { useIntl } from \"react-intl\";\nimport { expect, within } from \"storybook/test\";\nimport { PwaOfflineDialogProps } from \"./PwaOfflineDialog\";\n\nconst meta: Meta = {\n  title: \"Feedback/PWA Offline\",\n  decorators: [CommonDecorator, ToastDecorator],\n};\n\nexport default meta;\ntype Story = StoryObj<typeof meta>;\n\nexport const OfflineDialog: Story = {\n  render: () => {\n    const intl = useIntl();\n    return (\n      <Button\n        onPress={() => {\n          const [msg, opts] = PwaOfflineDialogProps(intl, () => console.log(\"onClose\"));\n          toast(msg, opts);\n        }}\n      >\n        Show Toast\n      </Button>\n    );\n  },\n  play: async ({ canvas, userEvent }) => {\n    await userEvent.click(canvas.getByRole(\"button\", { name: \"Show Toast\" }));\n\n    const body = within(document.body);\n    await expect(await body.findByText(/ready to work offline/i)).toBeInTheDocument();\n  },\n};\n"
+      }
+    }
+  }
+}

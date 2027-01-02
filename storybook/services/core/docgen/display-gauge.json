@@ -1,0 +1,189 @@
+{
+  "components": {
+    "display-gauge": {
+      "id": "display-gauge",
+      "path": "../web/src/components/display/gauge/Gauge.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Gauge",
+        "exportName": "Gauge",
+        "filePath": "../web/src/components/display/gauge/Gauge.tsx",
+        "props": {
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GaugeProps",
+              "fileName": "../web/src/components/display/gauge/Gauge.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GaugeProps",
+                "fileName": "../web/src/components/display/gauge/Gauge.tsx"
+              }
+            ]
+          },
+          "total": {
+            "name": "total",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GaugeProps",
+              "fileName": "../web/src/components/display/gauge/Gauge.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GaugeProps",
+                "fileName": "../web/src/components/display/gauge/Gauge.tsx"
+              }
+            ]
+          },
+          "subLabel": {
+            "name": "subLabel",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "GaugeProps",
+              "fileName": "../web/src/components/display/gauge/Gauge.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GaugeProps",
+                "fileName": "../web/src/components/display/gauge/Gauge.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "132"
+            },
+            "parent": {
+              "name": "GaugeProps",
+              "fileName": "../web/src/components/display/gauge/Gauge.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GaugeProps",
+                "fileName": "../web/src/components/display/gauge/Gauge.tsx"
+              }
+            ]
+          },
+          "strokeWidth": {
+            "name": "strokeWidth",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "12"
+            },
+            "parent": {
+              "name": "GaugeProps",
+              "fileName": "../web/src/components/display/gauge/Gauge.tsx"
+            },
+            "declarations": [
+              {
+                "name": "GaugeProps",
+                "fileName": "../web/src/components/display/gauge/Gauge.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "total": {
+          "name": "total",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "subLabel": {
+          "name": "subLabel",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "132"
+            }
+          }
+        },
+        "strokeWidth": {
+          "name": "strokeWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "12"
+            }
+          }
+        }
+      }
+    }
+  }
+}

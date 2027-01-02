@@ -1,0 +1,21 @@
+{
+  "components": {
+    "feedback-pwa-update": {
+      "id": "feedback-pwa-update",
+      "name": "PWAUpdate",
+      "path": "../web/src/components/feedback/pwa-update-dialog/PwaUpdateDialog.stories.tsx",
+      "import": "import { Button } from '@heroui/react';",
+      "stories": {
+        "feedback-pwa-update--update-dialog": {
+          "id": "feedback-pwa-update--update-dialog",
+          "name": "Update Dialog",
+          "snippet": "const UpdateDialog = () => {\n  const intl = useIntl();\n  return (\n    <Button\n      onPress={() => {\n        const [msg, opts] = PwaUpdateDialogProps(\n          intl,\n          \"App\",\n          () => console.log(\"onClose\"),\n          () => console.log(\"onUpdate\")\n        );\n        toast(msg, opts);\n      }}\n    >\n      Show Toast\n    </Button>\n  );\n};",
+          "template": [
+            "const UpdateDialog = () => {\n  const intl = useIntl();\n  return (\n    <Button\n      onPress={() => {\n        const [msg, opts] = PwaUpdateDialogProps(\n          intl,\n          \"App\",\n          () => console.log(\"onClose\"),\n          () => console.log(\"onUpdate\")\n        );\n        toast(msg, opts);\n      }}\n    >\n      Show Toast\n    </Button>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

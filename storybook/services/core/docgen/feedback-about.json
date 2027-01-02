@@ -1,0 +1,115 @@
+{
+  "components": {
+    "feedback-about": {
+      "id": "feedback-about",
+      "path": "../web/src/components/feedback/about-details/AboutDetails.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "AboutDetails",
+        "exportName": "AboutDetails",
+        "filePath": "../web/src/components/feedback/about-details/AboutDetails.tsx",
+        "props": {
+          "appName": {
+            "name": "appName",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AboutDetailsProps",
+              "fileName": "../web/src/components/feedback/about-details/AboutDetails.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AboutDetailsProps",
+                "fileName": "../web/src/components/feedback/about-details/AboutDetails.tsx"
+              }
+            ]
+          },
+          "appVersion": {
+            "name": "appVersion",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AboutDetailsProps",
+              "fileName": "../web/src/components/feedback/about-details/AboutDetails.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AboutDetailsProps",
+                "fileName": "../web/src/components/feedback/about-details/AboutDetails.tsx"
+              }
+            ]
+          },
+          "serverVersion": {
+            "name": "serverVersion",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AboutDetailsProps",
+              "fileName": "../web/src/components/feedback/about-details/AboutDetails.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AboutDetailsProps",
+                "fileName": "../web/src/components/feedback/about-details/AboutDetails.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "appName": {
+          "name": "appName",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "appVersion": {
+          "name": "appVersion",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "serverVersion": {
+          "name": "serverVersion",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

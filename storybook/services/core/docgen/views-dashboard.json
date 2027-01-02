@@ -1,0 +1,292 @@
+{
+  "components": {
+    "views-dashboard": {
+      "id": "views-dashboard",
+      "path": "../web/src/views/dashboard/DashboardView.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "DashboardView",
+        "exportName": "DashboardView",
+        "filePath": "../web/src/views/dashboard/DashboardView.tsx",
+        "props": {
+          "stats": {
+            "name": "stats",
+            "required": true,
+            "type": {
+              "name": "{ totalRevenue: number; totalUsers: number; activeUsers: number; conversionRate: number; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DashboardViewProps",
+              "fileName": "../web/src/views/dashboard/DashboardView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DashboardViewProps",
+                "fileName": "../web/src/views/dashboard/DashboardView.tsx"
+              }
+            ]
+          },
+          "chartData": {
+            "name": "chartData",
+            "required": true,
+            "type": {
+              "name": "{ label: string; revenue: number; expenses: number; }[]",
+              "element": {
+                "name": "{ label: string; revenue: number; expenses: number; }"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DashboardViewProps",
+              "fileName": "../web/src/views/dashboard/DashboardView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DashboardViewProps",
+                "fileName": "../web/src/views/dashboard/DashboardView.tsx"
+              }
+            ]
+          },
+          "recentTransactions": {
+            "name": "recentTransactions",
+            "required": true,
+            "type": {
+              "name": "{ id: string; customer: string; email: string; amount: number; status: string; date: string; }[]",
+              "element": {
+                "name": "{ id: string; customer: string; email: string; amount: number; status: string; date: string; }"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DashboardViewProps",
+              "fileName": "../web/src/views/dashboard/DashboardView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DashboardViewProps",
+                "fileName": "../web/src/views/dashboard/DashboardView.tsx"
+              }
+            ]
+          },
+          "kpis": {
+            "name": "kpis",
+            "required": true,
+            "type": {
+              "name": "{ id: \"active\" | \"revenue\" | \"users\" | \"conversion\"; deltaPct: number; deltaAbs: number; spark: number[]; }[]",
+              "element": {
+                "name": "{ id: \"active\" | \"revenue\" | \"users\" | \"conversion\"; deltaPct: number; deltaAbs: number; spark: number[]; }"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DashboardViewProps",
+              "fileName": "../web/src/views/dashboard/DashboardView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DashboardViewProps",
+                "fileName": "../web/src/views/dashboard/DashboardView.tsx"
+              }
+            ]
+          },
+          "cohorts": {
+            "name": "cohorts",
+            "required": true,
+            "type": {
+              "name": "{ key: \"dau\" | \"wau\" | \"mau\"; value: number; total: number; }[]",
+              "element": {
+                "name": "{ key: \"dau\" | \"wau\" | \"mau\"; value: number; total: number; }"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DashboardViewProps",
+              "fileName": "../web/src/views/dashboard/DashboardView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DashboardViewProps",
+                "fileName": "../web/src/views/dashboard/DashboardView.tsx"
+              }
+            ]
+          },
+          "channels": {
+            "name": "channels",
+            "required": true,
+            "type": {
+              "name": "{ key: \"direct\" | \"organic\" | \"referral\" | \"paid\" | \"other\"; pct: number; }[]",
+              "element": {
+                "name": "{ key: \"direct\" | \"organic\" | \"referral\" | \"paid\" | \"other\"; pct: number; }"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DashboardViewProps",
+              "fileName": "../web/src/views/dashboard/DashboardView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DashboardViewProps",
+                "fileName": "../web/src/views/dashboard/DashboardView.tsx"
+              }
+            ]
+          },
+          "activity": {
+            "name": "activity",
+            "required": true,
+            "type": {
+              "name": "{ key: string; title: string; detail: string; relativeTime: string; color: \"success\" | \"default\" | \"accent\" | \"warning\"; }[]",
+              "element": {
+                "name": "{ key: string; title: string; detail: string; relativeTime: string; color: \"success\" | \"default\" | \"accent\" | \"warning\"; }"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DashboardViewProps",
+              "fileName": "../web/src/views/dashboard/DashboardView.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DashboardViewProps",
+                "fileName": "../web/src/views/dashboard/DashboardView.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "stats": {
+          "name": "stats",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "{ totalRevenue: number; totalUsers: number; activeUsers: number; conversionRate: number; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ totalRevenue: number; totalUsers: number; activeUsers: number; conversionRate: number; }"
+            }
+          }
+        },
+        "chartData": {
+          "name": "chartData",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "{ label: string; revenue: number; expenses: number; }[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "{ label: string; revenue: number; expenses: number; }"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "{ label: string; revenue: number; expenses: number; }[]"
+            }
+          }
+        },
+        "recentTransactions": {
+          "name": "recentTransactions",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "{ id: string; customer: string; email: string; amount: number; status: string; date: string; }[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "{ id: string; customer: string; email: string; amount: number; status: string; date: string; }"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "{ id: string; customer: string; email: string; amount: number; status: string; date: string; }[]"
+            }
+          }
+        },
+        "kpis": {
+          "name": "kpis",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "{ id: \"active\" | \"revenue\" | \"users\" | \"conversion\"; deltaPct: number; deltaAbs: number; spark: number[]; }[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "{ id: \"active\" | \"revenue\" | \"users\" | \"conversion\"; deltaPct: number; deltaAbs: number; spark: number[]; }"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "{ id: \"active\" | \"revenue\" | \"users\" | \"conversion\"; deltaPct: number; deltaAbs: number; spark: number[]; }[]"
+            }
+          }
+        },
+        "cohorts": {
+          "name": "cohorts",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "{ key: \"dau\" | \"wau\" | \"mau\"; value: number; total: number; }[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "{ key: \"dau\" | \"wau\" | \"mau\"; value: number; total: number; }"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "{ key: \"dau\" | \"wau\" | \"mau\"; value: number; total: number; }[]"
+            }
+          }
+        },
+        "channels": {
+          "name": "channels",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "{ key: \"direct\" | \"organic\" | \"referral\" | \"paid\" | \"other\"; pct: number; }[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "{ key: \"direct\" | \"organic\" | \"referral\" | \"paid\" | \"other\"; pct: number; }"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "{ key: \"direct\" | \"organic\" | \"referral\" | \"paid\" | \"other\"; pct: number; }[]"
+            }
+          }
+        },
+        "activity": {
+          "name": "activity",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "{ key: string; title: string; detail: string; relativeTime: string; color: \"success\" | \"default\" | \"accent\" | \"warning\"; }[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "{ key: string; title: string; detail: string; relativeTime: string; color: \"success\" | \"default\" | \"accent\" | \"warning\"; }"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "{ key: string; title: string; detail: string; relativeTime: string; color: \"success\" | \"default\" | \"accent\" | \"warning\"; }[]"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "components": {
+    "views-notes": {
+      "id": "views-notes",
+      "name": "Component",
+      "path": "../web/src/views/notes/NotesView.stories.tsx",
+      "import": "import { NotesView as Component } from './NotesView';\nimport { createNote } from '~/core/data/AppData';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "views-notes--default": {
+          "id": "views-notes--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Component\n    notes={{\n      notes: [\n        createNote({ title: \"Plan the launch\", body: \"Draft the announcement.\" }, new Date(NOW), \"N1\"),\n        createNote({ title: \"Book the venue\" }, new Date(NOW - 3_600_000), \"N2\"),\n      ],\n      onAdd: fn(),\n      onTogglePinned: fn(),\n      onArchive: fn(),\n    }}\n    syncStatus={{\n      now: NOW,\n      status: { state: \"synced\", method: \"github\", folderName: \"you/app-data\", lastSyncedAt: \"2026-10-21T09:58:00Z\" },\n      onPress: fn(),\n    }}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": "\n    notes={{\n      notes: [\n        createNote({ title: \"Plan the launch\", body: \"Draft the announcement.\" }, new Date(NOW), \"N1\"),\n        createNote({ title: \"Book the venue\" }, new Date(NOW - 3_600_000), \"N2\"),\n      ],\n      onAdd: fn(),\n      onTogglePinned: fn(),\n      onArchive: fn(),\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "syncStatus",
+              "text": "\n    syncStatus={{\n      now: NOW,\n      status: { state: \"synced\", method: \"github\", folderName: \"you/app-data\", lastSyncedAt: \"2026-10-21T09:58:00Z\" },\n      onPress: fn(),\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "notes",
+                "syncStatus"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `NOW` could not be resolved statically."
+        },
+        "views-notes--local-only": {
+          "id": "views-notes--local-only",
+          "name": "Local Only",
+          "snippet": "const LocalOnly = () => (\n  <Component\n    notes={{\n      notes: [],\n      onAdd: fn(),\n      onTogglePinned: fn(),\n      onArchive: fn(),\n    }}\n    syncStatus={{\n      now: NOW,\n      status: { state: \"local\", method: \"local\" },\n      onPress: fn(),\n    }}\n  />\n);",
+          "template": [
+            "const LocalOnly = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": "\n    notes={{\n      notes: [],\n      onAdd: fn(),\n      onTogglePinned: fn(),\n      onArchive: fn(),\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "syncStatus",
+              "text": "\n    syncStatus={{\n      now: NOW,\n      status: { state: \"local\", method: \"local\" },\n      onPress: fn(),\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "notes",
+                "syncStatus"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `NOW` could not be resolved statically."
+        },
+        "views-notes--phone": {
+          "id": "views-notes--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => (\n  <Component\n    notes={{\n      notes: [\n        createNote({ title: \"Plan the launch\", body: \"Draft the announcement.\" }, new Date(NOW), \"N1\"),\n        createNote({ title: \"Book the venue\" }, new Date(NOW - 3_600_000), \"N2\"),\n      ],\n      onAdd: fn(),\n      onTogglePinned: fn(),\n      onArchive: fn(),\n    }}\n    syncStatus={{\n      now: NOW,\n      status: { state: \"synced\", method: \"github\", folderName: \"you/app-data\", lastSyncedAt: \"2026-10-21T09:58:00Z\" },\n      onPress: fn(),\n    }}\n  />\n);",
+          "template": [
+            "const Phone = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "notes",
+              "text": "\n    notes={{\n      notes: [\n        createNote({ title: \"Plan the launch\", body: \"Draft the announcement.\" }, new Date(NOW), \"N1\"),\n        createNote({ title: \"Book the venue\" }, new Date(NOW - 3_600_000), \"N2\"),\n      ],\n      onAdd: fn(),\n      onTogglePinned: fn(),\n      onArchive: fn(),\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "syncStatus",
+              "text": "\n    syncStatus={{\n      now: NOW,\n      status: { state: \"synced\", method: \"github\", folderName: \"you/app-data\", lastSyncedAt: \"2026-10-21T09:58:00Z\" },\n      onPress: fn(),\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "notes",
+                "syncStatus"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `NOW` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

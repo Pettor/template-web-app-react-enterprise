@@ -1,0 +1,1 @@
+import{Bt as e,zt as t}from"./DocsRenderer-VNB4F7I7--UfTTLS_.js";t();export{e as MDXProvider};

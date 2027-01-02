@@ -1,0 +1,410 @@
+{
+  "components": {
+    "display-sync-status-card": {
+      "id": "display-sync-status-card",
+      "name": "Component",
+      "path": "../web/src/components/display/sync-status/SyncStatusCard.stories.tsx",
+      "import": "import { SyncStatusCard as Component } from './SyncStatusCard';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "display-sync-status-card--synced": {
+          "id": "display-sync-status-card--synced",
+          "name": "Synced",
+          "snippet": "const Synced = () => (\n  <Component\n    now={Date.parse(\"2026-10-21T10:00:00Z\")}\n    status={{ state: \"synced\", method: \"folder\", folderName: \"app-data\", lastSyncedAt: \"2026-10-21T09:55:00Z\" }}\n    onPress={fn()}\n  />\n);",
+          "template": [
+            "const Synced = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={Date.parse(\"2026-10-21T10:00:00Z\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status={{ state: \"synced\", method: \"folder\", folderName: \"app-data\", lastSyncedAt: \"2026-10-21T09:55:00Z\" }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPress",
+              "text": "\n    onPress={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "now",
+                "status",
+                "onPress"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sync-status-card--synced-just-now": {
+          "id": "display-sync-status-card--synced-just-now",
+          "name": "Synced Just Now",
+          "snippet": "const SyncedJustNow = () => (\n  <Component\n    now={Date.parse(\"2026-10-21T10:00:00Z\")}\n    status={{ state: \"synced\", method: \"github\", folderName: \"you/app-data\", lastSyncedAt: \"2026-10-21T09:59:50Z\" }}\n    onPress={fn()}\n  />\n);",
+          "template": [
+            "const SyncedJustNow = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={Date.parse(\"2026-10-21T10:00:00Z\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status={{ state: \"synced\", method: \"github\", folderName: \"you/app-data\", lastSyncedAt: \"2026-10-21T09:59:50Z\" }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPress",
+              "text": "\n    onPress={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "now",
+                "status",
+                "onPress"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sync-status-card--local-only": {
+          "id": "display-sync-status-card--local-only",
+          "name": "Local Only",
+          "snippet": "const LocalOnly = () => (\n  <Component\n    now={Date.parse(\"2026-10-21T10:00:00Z\")}\n    status={{ state: \"local\", method: \"local\" }}\n    onPress={fn()}\n  />\n);",
+          "template": [
+            "const LocalOnly = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={Date.parse(\"2026-10-21T10:00:00Z\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status={{ state: \"local\", method: \"local\" }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPress",
+              "text": "\n    onPress={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "now",
+                "status",
+                "onPress"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sync-status-card--syncing": {
+          "id": "display-sync-status-card--syncing",
+          "name": "Syncing",
+          "snippet": "const Syncing = () => (\n  <Component\n    now={Date.parse(\"2026-10-21T10:00:00Z\")}\n    status={{ state: \"syncing\", method: \"github\", folderName: \"you/app-data\" }}\n    onPress={fn()}\n  />\n);",
+          "template": [
+            "const Syncing = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={Date.parse(\"2026-10-21T10:00:00Z\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status={{ state: \"syncing\", method: \"github\", folderName: \"you/app-data\" }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPress",
+              "text": "\n    onPress={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "now",
+                "status",
+                "onPress"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sync-status-card--pending-changes": {
+          "id": "display-sync-status-card--pending-changes",
+          "name": "Pending Changes",
+          "snippet": "const PendingChanges = () => (\n  <Component\n    now={Date.parse(\"2026-10-21T10:00:00Z\")}\n    status={{\n      state: \"synced\",\n      method: \"github\",\n      folderName: \"you/app-data\",\n      lastSyncedAt: \"2026-10-21T09:58:00Z\",\n      hasPendingChanges: true,\n    }}\n    onPress={fn()}\n  />\n);",
+          "template": [
+            "const PendingChanges = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={Date.parse(\"2026-10-21T10:00:00Z\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status={{\n      state: \"synced\",\n      method: \"github\",\n      folderName: \"you/app-data\",\n      lastSyncedAt: \"2026-10-21T09:58:00Z\",\n      hasPendingChanges: true,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPress",
+              "text": "\n    onPress={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "now",
+                "status",
+                "onPress"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sync-status-card--needs-permission": {
+          "id": "display-sync-status-card--needs-permission",
+          "name": "Needs Permission",
+          "snippet": "const NeedsPermission = () => (\n  <Component\n    now={Date.parse(\"2026-10-21T10:00:00Z\")}\n    status={{ state: \"needs-permission\", method: \"folder\", folderName: \"app-data\" }}\n    onPress={fn()}\n  />\n);",
+          "template": [
+            "const NeedsPermission = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={Date.parse(\"2026-10-21T10:00:00Z\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status={{ state: \"needs-permission\", method: \"folder\", folderName: \"app-data\" }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPress",
+              "text": "\n    onPress={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "now",
+                "status",
+                "onPress"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sync-status-card--outdated": {
+          "id": "display-sync-status-card--outdated",
+          "name": "Outdated",
+          "snippet": "const Outdated = () => (\n  <Component\n    now={Date.parse(\"2026-10-21T10:00:00Z\")}\n    status={{ state: \"outdated\", method: \"github\", folderName: \"you/app-data\", folderVersion: 2 }}\n    onPress={fn()}\n  />\n);",
+          "template": [
+            "const Outdated = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={Date.parse(\"2026-10-21T10:00:00Z\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status={{ state: \"outdated\", method: \"github\", folderName: \"you/app-data\", folderVersion: 2 }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPress",
+              "text": "\n    onPress={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "now",
+                "status",
+                "onPress"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sync-status-card--sync-error": {
+          "id": "display-sync-status-card--sync-error",
+          "name": "Sync Error",
+          "snippet": "const SyncError = () => (\n  <Component\n    now={Date.parse(\"2026-10-21T10:00:00Z\")}\n    status={{ state: \"error\", method: \"github\", folderName: \"you/app-data\", error: \"Bad credentials\" }}\n    onPress={fn()}\n  />\n);",
+          "template": [
+            "const SyncError = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={Date.parse(\"2026-10-21T10:00:00Z\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status={{ state: \"error\", method: \"github\", folderName: \"you/app-data\", error: \"Bad credentials\" }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPress",
+              "text": "\n    onPress={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "now",
+                "status",
+                "onPress"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sync-status-card--icon": {
+          "id": "display-sync-status-card--icon",
+          "name": "Icon",
+          "snippet": "const Icon = () => (\n  <Component\n    now={Date.parse(\"2026-10-21T10:00:00Z\")}\n    status={{ state: \"synced\", method: \"folder\", folderName: \"app-data\", lastSyncedAt: \"2026-10-21T09:55:00Z\" }}\n    onPress={fn()}\n    variant=\"icon\"\n  />\n);",
+          "template": [
+            "const Icon = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={Date.parse(\"2026-10-21T10:00:00Z\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status={{ state: \"synced\", method: \"folder\", folderName: \"app-data\", lastSyncedAt: \"2026-10-21T09:55:00Z\" }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPress",
+              "text": "\n    onPress={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"icon\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "now",
+                "status",
+                "onPress",
+                "variant"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sync-status-card--opens-settings": {
+          "id": "display-sync-status-card--opens-settings",
+          "name": "Opens Settings",
+          "snippet": "const OpensSettings = () => (\n  <Component\n    now={Date.parse(\"2026-10-21T10:00:00Z\")}\n    status={{ state: \"synced\", method: \"folder\", folderName: \"app-data\", lastSyncedAt: \"2026-10-21T09:55:00Z\" }}\n    onPress={fn()}\n  />\n);",
+          "template": [
+            "const OpensSettings = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "now",
+              "text": "\n    now={Date.parse(\"2026-10-21T10:00:00Z\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status={{ state: \"synced\", method: \"folder\", folderName: \"app-data\", lastSyncedAt: \"2026-10-21T09:55:00Z\" }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onPress",
+              "text": "\n    onPress={fn()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "now",
+                "status",
+                "onPress"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

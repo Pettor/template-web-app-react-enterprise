@@ -1,0 +1,591 @@
+{
+  "components": {
+    "feedback-settings-modal": {
+      "id": "feedback-settings-modal",
+      "name": "Component",
+      "path": "../web/src/components/feedback/settings-modal/SettingsModal.stories.tsx",
+      "import": "import { SettingsModal as Component } from './SettingsModal';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "feedback-settings-modal--default": {
+          "id": "feedback-settings-modal--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Component\n    isOpen\n    sections={[\"account\", \"appearance\", \"sync\", \"about\"]}\n    onClose={() => console.log(\"onClose\")}\n    account={{\n      name: \"John Doe\",\n      email: \"john.doe@example.com\",\n    }}\n    appearance={{\n      themeSelector: {\n        mode: \"auto\" as const,\n        onSelect: (mode: string) => console.log(\"onSelect\", mode),\n      },\n    }}\n    sync={{\n      status: { state: \"local\", method: \"local\" },\n      isFolderSupported: true,\n      deviceName: \"Mac\",\n      onConnectFolder: fn(async () => \"cancelled\" as const),\n      onConnectGitHub: fn(async () => ({ result: \"error\" as const, errorKind: \"unauthorized\" as const, detail: \"\" })),\n      onReconnect: fn(),\n      onDisconnect: fn(),\n      onSyncNow: fn(),\n      onDeviceNameChange: fn(),\n      now: Date.parse(\"2026-10-21T10:00:00Z\"),\n    }}\n    aboutDetails={{\n      appName: \"My App\",\n      appVersion: \"1.0.0\",\n      serverVersion: \"2.0.0\",\n      onShowWhatsNew: () => console.log(\"onShowWhatsNew\"),\n    }}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": "\n    isOpen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sections",
+              "text": "\n    sections={[\"account\", \"appearance\", \"sync\", \"about\"]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={() => console.log(\"onClose\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "account",
+              "text": "\n    account={{\n      name: \"John Doe\",\n      email: \"john.doe@example.com\",\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "appearance",
+              "text": "\n    appearance={{\n      themeSelector: {\n        mode: \"auto\" as const,\n        onSelect: (mode: string) => console.log(\"onSelect\", mode),\n      },\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sync",
+              "text": "\n    sync={{\n      status: { state: \"local\", method: \"local\" },\n      isFolderSupported: true,\n      deviceName: \"Mac\",\n      onConnectFolder: fn(async () => \"cancelled\" as const),\n      onConnectGitHub: fn(async () => ({ result: \"error\" as const, errorKind: \"unauthorized\" as const, detail: \"\" })),\n      onReconnect: fn(),\n      onDisconnect: fn(),\n      onSyncNow: fn(),\n      onDeviceNameChange: fn(),\n      now: Date.parse(\"2026-10-21T10:00:00Z\"),\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aboutDetails",
+              "text": "\n    aboutDetails={{\n      appName: \"My App\",\n      appVersion: \"1.0.0\",\n      serverVersion: \"2.0.0\",\n      onShowWhatsNew: () => console.log(\"onShowWhatsNew\"),\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "sections",
+                "onClose",
+                "account",
+                "appearance",
+                "sync",
+                "aboutDetails"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "feedback-settings-modal--account": {
+          "id": "feedback-settings-modal--account",
+          "name": "Account",
+          "snippet": "const Account = () => (\n  <Component\n    isOpen\n    sections={[\"account\", \"appearance\", \"sync\", \"about\"]}\n    onClose={() => console.log(\"onClose\")}\n    account={{\n      name: \"John Doe\",\n      email: \"john.doe@example.com\",\n    }}\n    appearance={{\n      themeSelector: {\n        mode: \"auto\" as const,\n        onSelect: (mode: string) => console.log(\"onSelect\", mode),\n      },\n    }}\n    sync={{\n      status: { state: \"local\", method: \"local\" },\n      isFolderSupported: true,\n      deviceName: \"Mac\",\n      onConnectFolder: fn(async () => \"cancelled\" as const),\n      onConnectGitHub: fn(async () => ({ result: \"error\" as const, errorKind: \"unauthorized\" as const, detail: \"\" })),\n      onReconnect: fn(),\n      onDisconnect: fn(),\n      onSyncNow: fn(),\n      onDeviceNameChange: fn(),\n      now: Date.parse(\"2026-10-21T10:00:00Z\"),\n    }}\n    aboutDetails={{\n      appName: \"My App\",\n      appVersion: \"1.0.0\",\n      serverVersion: \"2.0.0\",\n      onShowWhatsNew: () => console.log(\"onShowWhatsNew\"),\n    }}\n    initialSection=\"account\"\n  />\n);",
+          "template": [
+            "const Account = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": "\n    isOpen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sections",
+              "text": "\n    sections={[\"account\", \"appearance\", \"sync\", \"about\"]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={() => console.log(\"onClose\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "account",
+              "text": "\n    account={{\n      name: \"John Doe\",\n      email: \"john.doe@example.com\",\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "appearance",
+              "text": "\n    appearance={{\n      themeSelector: {\n        mode: \"auto\" as const,\n        onSelect: (mode: string) => console.log(\"onSelect\", mode),\n      },\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sync",
+              "text": "\n    sync={{\n      status: { state: \"local\", method: \"local\" },\n      isFolderSupported: true,\n      deviceName: \"Mac\",\n      onConnectFolder: fn(async () => \"cancelled\" as const),\n      onConnectGitHub: fn(async () => ({ result: \"error\" as const, errorKind: \"unauthorized\" as const, detail: \"\" })),\n      onReconnect: fn(),\n      onDisconnect: fn(),\n      onSyncNow: fn(),\n      onDeviceNameChange: fn(),\n      now: Date.parse(\"2026-10-21T10:00:00Z\"),\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aboutDetails",
+              "text": "\n    aboutDetails={{\n      appName: \"My App\",\n      appVersion: \"1.0.0\",\n      serverVersion: \"2.0.0\",\n      onShowWhatsNew: () => console.log(\"onShowWhatsNew\"),\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "initialSection",
+              "text": "\n    initialSection=\"account\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "sections",
+                "onClose",
+                "account",
+                "appearance",
+                "sync",
+                "aboutDetails",
+                "initialSection"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "feedback-settings-modal--appearance": {
+          "id": "feedback-settings-modal--appearance",
+          "name": "Appearance",
+          "snippet": "const Appearance = () => (\n  <Component\n    isOpen\n    sections={[\"account\", \"appearance\", \"sync\", \"about\"]}\n    onClose={() => console.log(\"onClose\")}\n    account={{\n      name: \"John Doe\",\n      email: \"john.doe@example.com\",\n    }}\n    appearance={{\n      themeSelector: {\n        mode: \"auto\" as const,\n        onSelect: (mode: string) => console.log(\"onSelect\", mode),\n      },\n    }}\n    sync={{\n      status: { state: \"local\", method: \"local\" },\n      isFolderSupported: true,\n      deviceName: \"Mac\",\n      onConnectFolder: fn(async () => \"cancelled\" as const),\n      onConnectGitHub: fn(async () => ({ result: \"error\" as const, errorKind: \"unauthorized\" as const, detail: \"\" })),\n      onReconnect: fn(),\n      onDisconnect: fn(),\n      onSyncNow: fn(),\n      onDeviceNameChange: fn(),\n      now: Date.parse(\"2026-10-21T10:00:00Z\"),\n    }}\n    aboutDetails={{\n      appName: \"My App\",\n      appVersion: \"1.0.0\",\n      serverVersion: \"2.0.0\",\n      onShowWhatsNew: () => console.log(\"onShowWhatsNew\"),\n    }}\n    initialSection=\"appearance\"\n  />\n);",
+          "template": [
+            "const Appearance = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": "\n    isOpen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sections",
+              "text": "\n    sections={[\"account\", \"appearance\", \"sync\", \"about\"]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={() => console.log(\"onClose\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "account",
+              "text": "\n    account={{\n      name: \"John Doe\",\n      email: \"john.doe@example.com\",\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "appearance",
+              "text": "\n    appearance={{\n      themeSelector: {\n        mode: \"auto\" as const,\n        onSelect: (mode: string) => console.log(\"onSelect\", mode),\n      },\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sync",
+              "text": "\n    sync={{\n      status: { state: \"local\", method: \"local\" },\n      isFolderSupported: true,\n      deviceName: \"Mac\",\n      onConnectFolder: fn(async () => \"cancelled\" as const),\n      onConnectGitHub: fn(async () => ({ result: \"error\" as const, errorKind: \"unauthorized\" as const, detail: \"\" })),\n      onReconnect: fn(),\n      onDisconnect: fn(),\n      onSyncNow: fn(),\n      onDeviceNameChange: fn(),\n      now: Date.parse(\"2026-10-21T10:00:00Z\"),\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aboutDetails",
+              "text": "\n    aboutDetails={{\n      appName: \"My App\",\n      appVersion: \"1.0.0\",\n      serverVersion: \"2.0.0\",\n      onShowWhatsNew: () => console.log(\"onShowWhatsNew\"),\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "initialSection",
+              "text": "\n    initialSection=\"appearance\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "sections",
+                "onClose",
+                "account",
+                "appearance",
+                "sync",
+                "aboutDetails",
+                "initialSection"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "feedback-settings-modal--sync": {
+          "id": "feedback-settings-modal--sync",
+          "name": "Sync",
+          "snippet": "const Sync = () => (\n  <Component\n    isOpen\n    sections={[\"account\", \"appearance\", \"sync\", \"about\"]}\n    onClose={() => console.log(\"onClose\")}\n    account={{\n      name: \"John Doe\",\n      email: \"john.doe@example.com\",\n    }}\n    appearance={{\n      themeSelector: {\n        mode: \"auto\" as const,\n        onSelect: (mode: string) => console.log(\"onSelect\", mode),\n      },\n    }}\n    sync={{\n      status: { state: \"local\", method: \"local\" },\n      isFolderSupported: true,\n      deviceName: \"Mac\",\n      onConnectFolder: fn(async () => \"cancelled\" as const),\n      onConnectGitHub: fn(async () => ({ result: \"error\" as const, errorKind: \"unauthorized\" as const, detail: \"\" })),\n      onReconnect: fn(),\n      onDisconnect: fn(),\n      onSyncNow: fn(),\n      onDeviceNameChange: fn(),\n      now: Date.parse(\"2026-10-21T10:00:00Z\"),\n    }}\n    aboutDetails={{\n      appName: \"My App\",\n      appVersion: \"1.0.0\",\n      serverVersion: \"2.0.0\",\n      onShowWhatsNew: () => console.log(\"onShowWhatsNew\"),\n    }}\n    initialSection=\"sync\"\n  />\n);",
+          "template": [
+            "const Sync = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": "\n    isOpen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sections",
+              "text": "\n    sections={[\"account\", \"appearance\", \"sync\", \"about\"]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={() => console.log(\"onClose\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "account",
+              "text": "\n    account={{\n      name: \"John Doe\",\n      email: \"john.doe@example.com\",\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "appearance",
+              "text": "\n    appearance={{\n      themeSelector: {\n        mode: \"auto\" as const,\n        onSelect: (mode: string) => console.log(\"onSelect\", mode),\n      },\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sync",
+              "text": "\n    sync={{\n      status: { state: \"local\", method: \"local\" },\n      isFolderSupported: true,\n      deviceName: \"Mac\",\n      onConnectFolder: fn(async () => \"cancelled\" as const),\n      onConnectGitHub: fn(async () => ({ result: \"error\" as const, errorKind: \"unauthorized\" as const, detail: \"\" })),\n      onReconnect: fn(),\n      onDisconnect: fn(),\n      onSyncNow: fn(),\n      onDeviceNameChange: fn(),\n      now: Date.parse(\"2026-10-21T10:00:00Z\"),\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aboutDetails",
+              "text": "\n    aboutDetails={{\n      appName: \"My App\",\n      appVersion: \"1.0.0\",\n      serverVersion: \"2.0.0\",\n      onShowWhatsNew: () => console.log(\"onShowWhatsNew\"),\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "initialSection",
+              "text": "\n    initialSection=\"sync\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "sections",
+                "onClose",
+                "account",
+                "appearance",
+                "sync",
+                "aboutDetails",
+                "initialSection"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "feedback-settings-modal--sync-with-git-hub": {
+          "id": "feedback-settings-modal--sync-with-git-hub",
+          "name": "Sync With Git Hub",
+          "snippet": "const SyncWithGitHub = () => (\n  <Component\n    isOpen\n    sections={[\"account\", \"appearance\", \"sync\", \"about\"]}\n    onClose={() => console.log(\"onClose\")}\n    account={{\n      name: \"John Doe\",\n      email: \"john.doe@example.com\",\n    }}\n    appearance={{\n      themeSelector: {\n        mode: \"auto\" as const,\n        onSelect: (mode: string) => console.log(\"onSelect\", mode),\n      },\n    }}\n    sync={{\n      status: {\n        state: \"synced\",\n        method: \"github\",\n        folderName: \"you/app-data\",\n        lastSyncedAt: \"2026-10-21T09:58:00Z\",\n        git: { remoteUrl: \"github.com/you/app-data\", branch: \"main\", lastSyncedAt: \"2026-10-21T09:58:00Z\" },\n      },\n      isFolderSupported: true,\n      deviceName: \"Mac\",\n      onConnectFolder: fn(async () => \"cancelled\" as const),\n      onConnectGitHub: fn(async () => ({ result: \"error\" as const, errorKind: \"unauthorized\" as const, detail: \"\" })),\n      onReconnect: fn(),\n      onDisconnect: fn(),\n      onSyncNow: fn(),\n      onDeviceNameChange: fn(),\n      now: Date.parse(\"2026-10-21T10:00:00Z\"),\n    }}\n    aboutDetails={{\n      appName: \"My App\",\n      appVersion: \"1.0.0\",\n      serverVersion: \"2.0.0\",\n      onShowWhatsNew: () => console.log(\"onShowWhatsNew\"),\n    }}\n    initialSection=\"sync\"\n  />\n);",
+          "template": [
+            "const SyncWithGitHub = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": "\n    isOpen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sections",
+              "text": "\n    sections={[\"account\", \"appearance\", \"sync\", \"about\"]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={() => console.log(\"onClose\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "account",
+              "text": "\n    account={{\n      name: \"John Doe\",\n      email: \"john.doe@example.com\",\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "appearance",
+              "text": "\n    appearance={{\n      themeSelector: {\n        mode: \"auto\" as const,\n        onSelect: (mode: string) => console.log(\"onSelect\", mode),\n      },\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sync",
+              "text": "\n    sync={{\n      status: {\n        state: \"synced\",\n        method: \"github\",\n        folderName: \"you/app-data\",\n        lastSyncedAt: \"2026-10-21T09:58:00Z\",\n        git: { remoteUrl: \"github.com/you/app-data\", branch: \"main\", lastSyncedAt: \"2026-10-21T09:58:00Z\" },\n      },\n      isFolderSupported: true,\n      deviceName: \"Mac\",\n      onConnectFolder: fn(async () => \"cancelled\" as const),\n      onConnectGitHub: fn(async () => ({ result: \"error\" as const, errorKind: \"unauthorized\" as const, detail: \"\" })),\n      onReconnect: fn(),\n      onDisconnect: fn(),\n      onSyncNow: fn(),\n      onDeviceNameChange: fn(),\n      now: Date.parse(\"2026-10-21T10:00:00Z\"),\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aboutDetails",
+              "text": "\n    aboutDetails={{\n      appName: \"My App\",\n      appVersion: \"1.0.0\",\n      serverVersion: \"2.0.0\",\n      onShowWhatsNew: () => console.log(\"onShowWhatsNew\"),\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "initialSection",
+              "text": "\n    initialSection=\"sync\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "sections",
+                "onClose",
+                "account",
+                "appearance",
+                "sync",
+                "aboutDetails",
+                "initialSection"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "feedback-settings-modal--sync-with-local-git-repo": {
+          "id": "feedback-settings-modal--sync-with-local-git-repo",
+          "name": "Sync With Local Git Repo",
+          "snippet": "const SyncWithLocalGitRepo = () => (\n  <Component\n    isOpen\n    sections={[\"account\", \"appearance\", \"sync\", \"about\"]}\n    onClose={() => console.log(\"onClose\")}\n    account={{\n      name: \"John Doe\",\n      email: \"john.doe@example.com\",\n    }}\n    appearance={{\n      themeSelector: {\n        mode: \"auto\" as const,\n        onSelect: (mode: string) => console.log(\"onSelect\", mode),\n      },\n    }}\n    sync={{\n      status: {\n        state: \"synced\",\n        method: \"folder\",\n        folderName: \"app-data\",\n        lastSyncedAt: \"2026-10-21T09:59:00Z\",\n        git: { isLocalClone: true, branch: \"main\", remoteUrl: \"git@github.com:you/app-data.git\" },\n      },\n      isFolderSupported: true,\n      deviceName: \"Mac\",\n      onConnectFolder: fn(async () => \"cancelled\" as const),\n      onConnectGitHub: fn(async () => ({ result: \"error\" as const, errorKind: \"unauthorized\" as const, detail: \"\" })),\n      onReconnect: fn(),\n      onDisconnect: fn(),\n      onSyncNow: fn(),\n      onDeviceNameChange: fn(),\n      now: Date.parse(\"2026-10-21T10:00:00Z\"),\n    }}\n    aboutDetails={{\n      appName: \"My App\",\n      appVersion: \"1.0.0\",\n      serverVersion: \"2.0.0\",\n      onShowWhatsNew: () => console.log(\"onShowWhatsNew\"),\n    }}\n    initialSection=\"sync\"\n  />\n);",
+          "template": [
+            "const SyncWithLocalGitRepo = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": "\n    isOpen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sections",
+              "text": "\n    sections={[\"account\", \"appearance\", \"sync\", \"about\"]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={() => console.log(\"onClose\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "account",
+              "text": "\n    account={{\n      name: \"John Doe\",\n      email: \"john.doe@example.com\",\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "appearance",
+              "text": "\n    appearance={{\n      themeSelector: {\n        mode: \"auto\" as const,\n        onSelect: (mode: string) => console.log(\"onSelect\", mode),\n      },\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sync",
+              "text": "\n    sync={{\n      status: {\n        state: \"synced\",\n        method: \"folder\",\n        folderName: \"app-data\",\n        lastSyncedAt: \"2026-10-21T09:59:00Z\",\n        git: { isLocalClone: true, branch: \"main\", remoteUrl: \"git@github.com:you/app-data.git\" },\n      },\n      isFolderSupported: true,\n      deviceName: \"Mac\",\n      onConnectFolder: fn(async () => \"cancelled\" as const),\n      onConnectGitHub: fn(async () => ({ result: \"error\" as const, errorKind: \"unauthorized\" as const, detail: \"\" })),\n      onReconnect: fn(),\n      onDisconnect: fn(),\n      onSyncNow: fn(),\n      onDeviceNameChange: fn(),\n      now: Date.parse(\"2026-10-21T10:00:00Z\"),\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aboutDetails",
+              "text": "\n    aboutDetails={{\n      appName: \"My App\",\n      appVersion: \"1.0.0\",\n      serverVersion: \"2.0.0\",\n      onShowWhatsNew: () => console.log(\"onShowWhatsNew\"),\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "initialSection",
+              "text": "\n    initialSection=\"sync\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "sections",
+                "onClose",
+                "account",
+                "appearance",
+                "sync",
+                "aboutDetails",
+                "initialSection"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "feedback-settings-modal--about": {
+          "id": "feedback-settings-modal--about",
+          "name": "About",
+          "snippet": "const About = () => (\n  <Component\n    isOpen\n    sections={[\"account\", \"appearance\", \"sync\", \"about\"]}\n    onClose={() => console.log(\"onClose\")}\n    account={{\n      name: \"John Doe\",\n      email: \"john.doe@example.com\",\n    }}\n    appearance={{\n      themeSelector: {\n        mode: \"auto\" as const,\n        onSelect: (mode: string) => console.log(\"onSelect\", mode),\n      },\n    }}\n    sync={{\n      status: { state: \"local\", method: \"local\" },\n      isFolderSupported: true,\n      deviceName: \"Mac\",\n      onConnectFolder: fn(async () => \"cancelled\" as const),\n      onConnectGitHub: fn(async () => ({ result: \"error\" as const, errorKind: \"unauthorized\" as const, detail: \"\" })),\n      onReconnect: fn(),\n      onDisconnect: fn(),\n      onSyncNow: fn(),\n      onDeviceNameChange: fn(),\n      now: Date.parse(\"2026-10-21T10:00:00Z\"),\n    }}\n    aboutDetails={{\n      appName: \"My App\",\n      appVersion: \"1.0.0\",\n      serverVersion: \"2.0.0\",\n      onShowWhatsNew: () => console.log(\"onShowWhatsNew\"),\n    }}\n    initialSection=\"about\"\n  />\n);",
+          "template": [
+            "const About = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": "\n    isOpen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sections",
+              "text": "\n    sections={[\"account\", \"appearance\", \"sync\", \"about\"]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={() => console.log(\"onClose\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "account",
+              "text": "\n    account={{\n      name: \"John Doe\",\n      email: \"john.doe@example.com\",\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "appearance",
+              "text": "\n    appearance={{\n      themeSelector: {\n        mode: \"auto\" as const,\n        onSelect: (mode: string) => console.log(\"onSelect\", mode),\n      },\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sync",
+              "text": "\n    sync={{\n      status: { state: \"local\", method: \"local\" },\n      isFolderSupported: true,\n      deviceName: \"Mac\",\n      onConnectFolder: fn(async () => \"cancelled\" as const),\n      onConnectGitHub: fn(async () => ({ result: \"error\" as const, errorKind: \"unauthorized\" as const, detail: \"\" })),\n      onReconnect: fn(),\n      onDisconnect: fn(),\n      onSyncNow: fn(),\n      onDeviceNameChange: fn(),\n      now: Date.parse(\"2026-10-21T10:00:00Z\"),\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aboutDetails",
+              "text": "\n    aboutDetails={{\n      appName: \"My App\",\n      appVersion: \"1.0.0\",\n      serverVersion: \"2.0.0\",\n      onShowWhatsNew: () => console.log(\"onShowWhatsNew\"),\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "initialSection",
+              "text": "\n    initialSection=\"about\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "sections",
+                "onClose",
+                "account",
+                "appearance",
+                "sync",
+                "aboutDetails",
+                "initialSection"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "feedback-settings-modal--phone": {
+          "id": "feedback-settings-modal--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => (\n  <Component\n    isOpen\n    sections={[\"account\", \"appearance\", \"sync\", \"about\"]}\n    onClose={() => console.log(\"onClose\")}\n    account={{\n      name: \"John Doe\",\n      email: \"john.doe@example.com\",\n    }}\n    appearance={{\n      themeSelector: {\n        mode: \"auto\" as const,\n        onSelect: (mode: string) => console.log(\"onSelect\", mode),\n      },\n    }}\n    sync={{\n      status: { state: \"local\", method: \"local\" },\n      isFolderSupported: true,\n      deviceName: \"Mac\",\n      onConnectFolder: fn(async () => \"cancelled\" as const),\n      onConnectGitHub: fn(async () => ({ result: \"error\" as const, errorKind: \"unauthorized\" as const, detail: \"\" })),\n      onReconnect: fn(),\n      onDisconnect: fn(),\n      onSyncNow: fn(),\n      onDeviceNameChange: fn(),\n      now: Date.parse(\"2026-10-21T10:00:00Z\"),\n    }}\n    aboutDetails={{\n      appName: \"My App\",\n      appVersion: \"1.0.0\",\n      serverVersion: \"2.0.0\",\n      onShowWhatsNew: () => console.log(\"onShowWhatsNew\"),\n    }}\n  />\n);",
+          "template": [
+            "const Phone = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "isOpen",
+              "text": "\n    isOpen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sections",
+              "text": "\n    sections={[\"account\", \"appearance\", \"sync\", \"about\"]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n    onClose={() => console.log(\"onClose\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "account",
+              "text": "\n    account={{\n      name: \"John Doe\",\n      email: \"john.doe@example.com\",\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "appearance",
+              "text": "\n    appearance={{\n      themeSelector: {\n        mode: \"auto\" as const,\n        onSelect: (mode: string) => console.log(\"onSelect\", mode),\n      },\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "sync",
+              "text": "\n    sync={{\n      status: { state: \"local\", method: \"local\" },\n      isFolderSupported: true,\n      deviceName: \"Mac\",\n      onConnectFolder: fn(async () => \"cancelled\" as const),\n      onConnectGitHub: fn(async () => ({ result: \"error\" as const, errorKind: \"unauthorized\" as const, detail: \"\" })),\n      onReconnect: fn(),\n      onDisconnect: fn(),\n      onSyncNow: fn(),\n      onDeviceNameChange: fn(),\n      now: Date.parse(\"2026-10-21T10:00:00Z\"),\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aboutDetails",
+              "text": "\n    aboutDetails={{\n      appName: \"My App\",\n      appVersion: \"1.0.0\",\n      serverVersion: \"2.0.0\",\n      onShowWhatsNew: () => console.log(\"onShowWhatsNew\"),\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "isOpen",
+                "sections",
+                "onClose",
+                "account",
+                "appearance",
+                "sync",
+                "aboutDetails"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,443 @@
+{
+  "components": {
+    "input-input-field": {
+      "id": "input-input-field",
+      "path": "../web/src/components/input/input-field/InputField.stories.tsx",
+      "name": "InputFieldWrapper",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "InputField",
+        "exportName": "InputField",
+        "filePath": "../web/src/components/input/input-field/InputField.tsx",
+        "props": {
+          "field": {
+            "name": "field",
+            "required": true,
+            "type": {
+              "name": "AnyFieldApi"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputFieldProps",
+              "fileName": "../web/src/components/input/input-field/InputField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputFieldProps",
+                "fileName": "../web/src/components/input/input-field/InputField.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputFieldProps",
+              "fileName": "../web/src/components/input/input-field/InputField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputFieldProps",
+                "fileName": "../web/src/components/input/input-field/InputField.tsx"
+              }
+            ]
+          },
+          "startContent": {
+            "name": "startContent",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputFieldProps",
+              "fileName": "../web/src/components/input/input-field/InputField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputFieldProps",
+                "fileName": "../web/src/components/input/input-field/InputField.tsx"
+              }
+            ]
+          },
+          "endContent": {
+            "name": "endContent",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputFieldProps",
+              "fileName": "../web/src/components/input/input-field/InputField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputFieldProps",
+                "fileName": "../web/src/components/input/input-field/InputField.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "ClassNameOrFunction<InputRenderProps> | undefined"
+            },
+            "description": "The CSS [className](https://developer.mozilla.org/en-US/docs/Web/API/Element/className) for the\nelement. A function may be provided to compute the class based on component state.",
+            "defaultValue": {
+              "value": "'react-aria-Input'"
+            },
+            "parent": {
+              "name": "InputProps",
+              "fileName": "../../node_modules/.pnpm/react-aria-components@1.23.0_@types+react@19.3.4_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/react-aria-components/dist/types/src/Input.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "../../node_modules/.pnpm/react-aria-components@1.23.0_@types+react@19.3.4_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/react-aria-components/dist/types/src/Input.d.ts"
+              }
+            ]
+          },
+          "placeholder": {
+            "name": "placeholder",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Temporary text that occupies the text input when it is empty.\nSee [MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/placeholder).",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "../../node_modules/.pnpm/react-aria-components@1.23.0_@types+react@19.3.4_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/react-aria-components/dist/types/src/Input.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "../../node_modules/.pnpm/react-aria-components@1.23.0_@types+react@19.3.4_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/react-aria-components/dist/types/src/Input.d.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "StyleOrFunction<InputRenderProps> | undefined"
+            },
+            "description": "The inline [style](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement/style) for the\nelement. A function may be provided to compute the style based on component state.",
+            "defaultValue": null,
+            "parent": {
+              "name": "StyleRenderProps",
+              "fileName": "../../node_modules/.pnpm/react-aria-components@1.23.0_@types+react@19.3.4_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/react-aria-components/dist/types/src/utils.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "StyleRenderProps",
+                "fileName": "../../node_modules/.pnpm/react-aria-components@1.23.0_@types+react@19.3.4_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/react-aria-components/dist/types/src/utils.d.ts"
+              }
+            ]
+          },
+          "fullWidth": {
+            "name": "fullWidth",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\" | \"secondary\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"secondary\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null
+          },
+          "onHoverStart": {
+            "name": "onHoverStart",
+            "required": false,
+            "type": {
+              "name": "(e: HoverEvent) => void"
+            },
+            "description": "Handler that is called when a hover interaction starts.",
+            "defaultValue": null,
+            "parent": {
+              "name": "HoverEvents",
+              "fileName": "../../node_modules/.pnpm/@react-types+shared@3.37.1_@types+react@19.3.4_react@19.3.1/node_modules/@react-types/shared/src/events.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "HoverEvents",
+                "fileName": "../../node_modules/.pnpm/@react-types+shared@3.37.1_@types+react@19.3.4_react@19.3.1/node_modules/@react-types/shared/src/events.d.ts"
+              }
+            ]
+          },
+          "onHoverEnd": {
+            "name": "onHoverEnd",
+            "required": false,
+            "type": {
+              "name": "(e: HoverEvent) => void"
+            },
+            "description": "Handler that is called when a hover interaction ends.",
+            "defaultValue": null,
+            "parent": {
+              "name": "HoverEvents",
+              "fileName": "../../node_modules/.pnpm/@react-types+shared@3.37.1_@types+react@19.3.4_react@19.3.1/node_modules/@react-types/shared/src/events.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "HoverEvents",
+                "fileName": "../../node_modules/.pnpm/@react-types+shared@3.37.1_@types+react@19.3.4_react@19.3.1/node_modules/@react-types/shared/src/events.d.ts"
+              }
+            ]
+          },
+          "onHoverChange": {
+            "name": "onHoverChange",
+            "required": false,
+            "type": {
+              "name": "(isHovering: boolean) => void"
+            },
+            "description": "Handler that is called when the hover state changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "HoverEvents",
+              "fileName": "../../node_modules/.pnpm/@react-types+shared@3.37.1_@types+react@19.3.4_react@19.3.1/node_modules/@react-types/shared/src/events.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "HoverEvents",
+                "fileName": "../../node_modules/.pnpm/@react-types+shared@3.37.1_@types+react@19.3.4_react@19.3.1/node_modules/@react-types/shared/src/events.d.ts"
+              }
+            ]
+          },
+          "render": {
+            "name": "render",
+            "required": false,
+            "type": {
+              "name": "DOMRenderFunction<\"input\", InputRenderProps>"
+            },
+            "description": "Overrides the default DOM element with a custom render function.\nThis allows rendering existing components with built-in styles and behaviors\nsuch as router links, animation libraries, and pre-styled components.\n\nRequirements:\n\n- You must render the expected element type (e.g. if `<button>` is expected, you cannot render an\n  `<a>`).\n- Only a single root DOM element can be rendered (no fragments).\n- You must pass through props and ref to the underlying DOM element, merging with your own prop\n  as appropriate.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DOMRenderProps",
+              "fileName": "../../node_modules/.pnpm/react-aria-components@1.23.0_@types+react@19.3.4_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/react-aria-components/dist/types/src/utils.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "DOMRenderProps",
+                "fileName": "../../node_modules/.pnpm/react-aria-components@1.23.0_@types+react@19.3.4_react-dom@19.3.1_react@19.3.1__react@19.3.1/node_modules/react-aria-components/dist/types/src/utils.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "field": {
+          "name": "field",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "AnyFieldApi"
+          },
+          "table": {
+            "type": {
+              "summary": "AnyFieldApi"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "startContent": {
+          "name": "startContent",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "endContent": {
+          "name": "endContent",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "The CSS [className](https://developer.mozilla.org/en-US/docs/Web/API/Element/className) for the\nelement. A function may be provided to compute the class based on component state.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ClassNameOrFunction<InputRenderProps> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "ClassNameOrFunction<InputRenderProps> | undefined"
+            },
+            "defaultValue": {
+              "summary": "'react-aria-Input'"
+            }
+          }
+        },
+        "placeholder": {
+          "name": "placeholder",
+          "description": "Temporary text that occupies the text input when it is empty.\nSee [MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/placeholder).",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "The inline [style](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement/style) for the\nelement. A function may be provided to compute the style based on component state.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "StyleOrFunction<InputRenderProps> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "StyleOrFunction<InputRenderProps> | undefined"
+            }
+          }
+        },
+        "fullWidth": {
+          "name": "fullWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"primary\" | \"secondary\"",
+            "name": "enum",
+            "value": [
+              "primary",
+              "secondary"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\" | \"secondary\""
+            }
+          }
+        },
+        "onHoverStart": {
+          "name": "onHoverStart",
+          "description": "Handler that is called when a hover interaction starts.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: HoverEvent) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: HoverEvent) => void"
+            }
+          }
+        },
+        "onHoverEnd": {
+          "name": "onHoverEnd",
+          "description": "Handler that is called when a hover interaction ends.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: HoverEvent) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: HoverEvent) => void"
+            }
+          }
+        },
+        "onHoverChange": {
+          "name": "onHoverChange",
+          "description": "Handler that is called when the hover state changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(isHovering: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(isHovering: boolean) => void"
+            }
+          }
+        },
+        "render": {
+          "name": "render",
+          "description": "Overrides the default DOM element with a custom render function.\nThis allows rendering existing components with built-in styles and behaviors\nsuch as router links, animation libraries, and pre-styled components.\n\nRequirements:\n\n- You must render the expected element type (e.g. if `<button>` is expected, you cannot render an\n  `<a>`).\n- Only a single root DOM element can be rendered (no fragments).\n- You must pass through props and ref to the underlying DOM element, merging with your own prop\n  as appropriate.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "DOMRenderFunction<\"input\", InputRenderProps>"
+          },
+          "table": {
+            "type": {
+              "summary": "DOMRenderFunction<\"input\", InputRenderProps>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

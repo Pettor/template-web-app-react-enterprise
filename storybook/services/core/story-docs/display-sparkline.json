@@ -1,0 +1,261 @@
+{
+  "components": {
+    "display-sparkline": {
+      "id": "display-sparkline",
+      "name": "Component",
+      "path": "../web/src/components/display/sparkline/Sparkline.stories.tsx",
+      "import": "import { Sparkline as Component } from './Sparkline';",
+      "stories": {
+        "display-sparkline--accent": {
+          "id": "display-sparkline--accent",
+          "name": "Accent",
+          "snippet": "const Accent = () => (\n  <Component\n    data={[22, 24, 23, 28, 26, 31, 30, 34, 33, 38, 36, 45]}\n    stroke=\"var(--accent)\"\n    fill=\"var(--accent)\"\n  />\n);",
+          "template": [
+            "const Accent = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[22, 24, 23, 28, 26, 31, 30, 34, 33, 38, 36, 45]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stroke",
+              "text": "\n    stroke=\"var(--accent)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fill",
+              "text": "\n    fill=\"var(--accent)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "stroke",
+                "fill"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sparkline--success": {
+          "id": "display-sparkline--success",
+          "name": "Success",
+          "snippet": "const Success = () => (\n  <Component\n    data={[22, 24, 23, 28, 26, 31, 30, 34, 33, 38, 36, 45]}\n    stroke=\"var(--success)\"\n    fill=\"var(--success)\"\n  />\n);",
+          "template": [
+            "const Success = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[22, 24, 23, 28, 26, 31, 30, 34, 33, 38, 36, 45]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stroke",
+              "text": "\n    stroke=\"var(--success)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fill",
+              "text": "\n    fill=\"var(--success)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "stroke",
+                "fill"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sparkline--warning": {
+          "id": "display-sparkline--warning",
+          "name": "Warning",
+          "snippet": "const Warning = () => (\n  <Component\n    data={[14, 13.5, 14.2, 13, 13.5, 12.8, 13.1, 12.9, 12.6, 13.0, 12.8, 12.5]}\n    stroke=\"var(--warning)\"\n    fill=\"var(--warning)\"\n  />\n);",
+          "template": [
+            "const Warning = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[14, 13.5, 14.2, 13, 13.5, 12.8, 13.1, 12.9, 12.6, 13.0, 12.8, 12.5]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stroke",
+              "text": "\n    stroke=\"var(--warning)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fill",
+              "text": "\n    fill=\"var(--warning)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "stroke",
+                "fill"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sparkline--downtrend": {
+          "id": "display-sparkline--downtrend",
+          "name": "Downtrend",
+          "snippet": "const Downtrend = () => (\n  <Component\n    data={[45, 42, 38, 35, 33, 30, 28, 25, 22, 20, 18, 15]}\n    stroke=\"var(--danger)\"\n    fill=\"var(--danger)\"\n  />\n);",
+          "template": [
+            "const Downtrend = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[45, 42, 38, 35, 33, 30, 28, 25, 22, 20, 18, 15]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stroke",
+              "text": "\n    stroke=\"var(--danger)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fill",
+              "text": "\n    fill=\"var(--danger)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "stroke",
+                "fill"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sparkline--violet": {
+          "id": "display-sparkline--violet",
+          "name": "Violet",
+          "snippet": "const Violet = () => (\n  <Component\n    data={[22, 24, 23, 28, 26, 31, 30, 34, 33, 38, 36, 45]}\n    stroke=\"#9353d3\"\n    fill=\"#9353d3\"\n  />\n);",
+          "template": [
+            "const Violet = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[22, 24, 23, 28, 26, 31, 30, 34, 33, 38, 36, 45]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stroke",
+              "text": "\n    stroke=\"#9353d3\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fill",
+              "text": "\n    fill=\"#9353d3\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "stroke",
+                "fill"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "display-sparkline--wide": {
+          "id": "display-sparkline--wide",
+          "name": "Wide",
+          "snippet": "const Wide = () => (\n  <Component\n    data={[22, 24, 23, 28, 26, 31, 30, 34, 33, 38, 36, 45]}\n    stroke=\"var(--accent)\"\n    fill=\"var(--accent)\"\n    width={160}\n    height={40}\n  />\n);",
+          "template": [
+            "const Wide = () => (\n  <Component",
+            {
+              "kind": "attr",
+              "arg": "data",
+              "text": "\n    data={[22, 24, 23, 28, 26, 31, 30, 34, 33, 38, 36, 45]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stroke",
+              "text": "\n    stroke=\"var(--accent)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fill",
+              "text": "\n    fill=\"var(--accent)\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={160}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n    height={40}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data",
+                "stroke",
+                "fill",
+                "width",
+                "height"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

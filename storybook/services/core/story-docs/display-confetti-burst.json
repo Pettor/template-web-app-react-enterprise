@@ -1,0 +1,78 @@
+{
+  "components": {
+    "display-confetti-burst": {
+      "id": "display-confetti-burst",
+      "name": "Component",
+      "path": "../web/src/components/display/confetti-burst/ConfettiBurst.stories.tsx",
+      "import": "import { Button } from '@heroui/react';\nimport { ConfettiBurst as Component } from './ConfettiBurst';",
+      "stories": {
+        "display-confetti-burst--default": {
+          "id": "display-confetti-burst--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Component active />;",
+          "template": [
+            "const Default = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "display-confetti-burst--small": {
+          "id": "display-confetti-burst--small",
+          "name": "Small",
+          "snippet": "const Small = () => <Component active pieces={12} />;",
+          "template": [
+            "const Small = () => <Component",
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": " active",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "pieces",
+              "text": " pieces={12}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "active",
+                "pieces"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "display-confetti-burst--replay": {
+          "id": "display-confetti-burst--replay",
+          "name": "Replay",
+          "snippet": "const Replay = () => <ReplayExample />;",
+          "template": [
+            "const Replay = () => <ReplayExample />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

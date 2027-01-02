@@ -1,0 +1,21 @@
+{
+  "components": {
+    "feedback-sync-outdated": {
+      "id": "feedback-sync-outdated",
+      "name": "SyncOutdated",
+      "path": "../web/src/components/feedback/sync-outdated-dialog/SyncOutdatedDialog.stories.tsx",
+      "import": "import { Button } from '@heroui/react';",
+      "stories": {
+        "feedback-sync-outdated--outdated-dialog": {
+          "id": "feedback-sync-outdated--outdated-dialog",
+          "name": "Outdated Dialog",
+          "snippet": "const OutdatedDialog = () => {\n  const intl = useIntl();\n  return (\n    <Button\n      onPress={() => {\n        const [msg, opts] = SyncOutdatedDialogProps(\n          intl,\n          \"App\",\n          () => console.log(\"onClose\"),\n          () => console.log(\"onUpdate\")\n        );\n        toast(msg, opts);\n      }}\n    >\n      Show Toast\n    </Button>\n  );\n};",
+          "template": [
+            "const OutdatedDialog = () => {\n  const intl = useIntl();\n  return (\n    <Button\n      onPress={() => {\n        const [msg, opts] = SyncOutdatedDialogProps(\n          intl,\n          \"App\",\n          () => console.log(\"onClose\"),\n          () => console.log(\"onUpdate\")\n        );\n        toast(msg, opts);\n      }}\n    >\n      Show Toast\n    </Button>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

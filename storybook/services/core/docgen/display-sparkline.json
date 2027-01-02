@@ -1,0 +1,196 @@
+{
+  "components": {
+    "display-sparkline": {
+      "id": "display-sparkline",
+      "path": "../web/src/components/display/sparkline/Sparkline.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Sparkline",
+        "exportName": "Sparkline",
+        "filePath": "../web/src/components/display/sparkline/Sparkline.tsx",
+        "props": {
+          "data": {
+            "name": "data",
+            "required": true,
+            "type": {
+              "name": "number[]",
+              "element": {
+                "name": "number"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SparklineProps",
+              "fileName": "../web/src/components/display/sparkline/Sparkline.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SparklineProps",
+                "fileName": "../web/src/components/display/sparkline/Sparkline.tsx"
+              }
+            ]
+          },
+          "stroke": {
+            "name": "stroke",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SparklineProps",
+              "fileName": "../web/src/components/display/sparkline/Sparkline.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SparklineProps",
+                "fileName": "../web/src/components/display/sparkline/Sparkline.tsx"
+              }
+            ]
+          },
+          "fill": {
+            "name": "fill",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SparklineProps",
+              "fileName": "../web/src/components/display/sparkline/Sparkline.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SparklineProps",
+                "fileName": "../web/src/components/display/sparkline/Sparkline.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "86"
+            },
+            "parent": {
+              "name": "SparklineProps",
+              "fileName": "../web/src/components/display/sparkline/Sparkline.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SparklineProps",
+                "fileName": "../web/src/components/display/sparkline/Sparkline.tsx"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "28"
+            },
+            "parent": {
+              "name": "SparklineProps",
+              "fileName": "../web/src/components/display/sparkline/Sparkline.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SparklineProps",
+                "fileName": "../web/src/components/display/sparkline/Sparkline.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "data": {
+          "name": "data",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "number[]",
+            "name": "array",
+            "value": {
+              "name": "number"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "number[]"
+            }
+          }
+        },
+        "stroke": {
+          "name": "stroke",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "fill": {
+          "name": "fill",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "86"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "28"
+            }
+          }
+        }
+      }
+    }
+  }
+}

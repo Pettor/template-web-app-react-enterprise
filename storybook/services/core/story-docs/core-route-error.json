@@ -1,0 +1,55 @@
+{
+  "components": {
+    "core-route-error": {
+      "id": "core-route-error",
+      "name": "RouteError",
+      "path": "../web/src/core/routes/logic/RouteError.stories.tsx",
+      "import": "import { RouteError } from './RouteError';",
+      "stories": {
+        "core-route-error--default": {
+          "id": "core-route-error--default",
+          "name": "Default",
+          "snippet": "const Default = () => <RouteError />;",
+          "template": [
+            "const Default = () => <RouteError",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "core-route-error--with-error-message": {
+          "id": "core-route-error--with-error-message",
+          "name": "With Error Message",
+          "snippet": "const WithErrorMessage = () => (\n  <RouteError error={new Error(\"Failed to fetch data from /api/users\")} />\n);",
+          "template": [
+            "const WithErrorMessage = () => (\n  <RouteError",
+            {
+              "kind": "attr",
+              "arg": "error",
+              "text": " error={new Error(\"Failed to fetch data from /api/users\")}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "error"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

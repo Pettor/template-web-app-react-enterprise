@@ -1,0 +1,47 @@
+{
+  "components": {
+    "views-home": {
+      "id": "views-home",
+      "name": "Component",
+      "path": "../web/src/views/home/HomeView.stories.tsx",
+      "import": "import { HomeView as Component } from './HomeView';",
+      "stories": {
+        "views-home--fullscreen": {
+          "id": "views-home--fullscreen",
+          "name": "Fullscreen",
+          "snippet": "const Fullscreen = () => <Component />;",
+          "template": [
+            "const Fullscreen = () => <Component",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "views-home--phone": {
+          "id": "views-home--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => <Component />;",
+          "template": [
+            "const Phone = () => <Component",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

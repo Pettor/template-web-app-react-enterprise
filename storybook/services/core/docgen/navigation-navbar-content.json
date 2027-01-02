@@ -1,0 +1,220 @@
+{
+  "components": {
+    "navigation-navbar-content": {
+      "id": "navigation-navbar-content",
+      "path": "../web/src/components/navigation/navbar-content/NavbarContent.stories.tsx",
+      "name": "Component",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "NavbarContent",
+        "exportName": "NavbarContent",
+        "filePath": "../web/src/components/navigation/navbar-content/NavbarContent.tsx",
+        "props": {
+          "quickMenu": {
+            "name": "quickMenu",
+            "required": true,
+            "type": {
+              "name": "QuickMenuProps"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NavbarContentProps",
+              "fileName": "../web/src/components/navigation/navbar-content/NavbarContent.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavbarContentProps",
+                "fileName": "../web/src/components/navigation/navbar-content/NavbarContent.tsx"
+              }
+            ]
+          },
+          "socialLinks": {
+            "name": "socialLinks",
+            "required": true,
+            "type": {
+              "name": "NavMenuSocialLinks"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NavbarContentProps",
+              "fileName": "../web/src/components/navigation/navbar-content/NavbarContent.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavbarContentProps",
+                "fileName": "../web/src/components/navigation/navbar-content/NavbarContent.tsx"
+              }
+            ]
+          },
+          "avatarName": {
+            "name": "avatarName",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NavbarContentProps",
+              "fileName": "../web/src/components/navigation/navbar-content/NavbarContent.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavbarContentProps",
+                "fileName": "../web/src/components/navigation/navbar-content/NavbarContent.tsx"
+              }
+            ]
+          },
+          "syncStatus": {
+            "name": "syncStatus",
+            "required": false,
+            "type": {
+              "name": "SyncStatusCardProps"
+            },
+            "description": "Shows where the data is synced; opens the sync settings when pressed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "NavbarContentProps",
+              "fileName": "../web/src/components/navigation/navbar-content/NavbarContent.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavbarContentProps",
+                "fileName": "../web/src/components/navigation/navbar-content/NavbarContent.tsx"
+              }
+            ]
+          },
+          "activeTab": {
+            "name": "activeTab",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"home\""
+            },
+            "parent": {
+              "name": "NavbarContentProps",
+              "fileName": "../web/src/components/navigation/navbar-content/NavbarContent.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavbarContentProps",
+                "fileName": "../web/src/components/navigation/navbar-content/NavbarContent.tsx"
+              }
+            ]
+          },
+          "onTabChange": {
+            "name": "onTabChange",
+            "required": false,
+            "type": {
+              "name": "(id: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NavbarContentProps",
+              "fileName": "../web/src/components/navigation/navbar-content/NavbarContent.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NavbarContentProps",
+                "fileName": "../web/src/components/navigation/navbar-content/NavbarContent.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "quickMenu": {
+          "name": "quickMenu",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "QuickMenuProps"
+          },
+          "table": {
+            "type": {
+              "summary": "QuickMenuProps"
+            }
+          }
+        },
+        "socialLinks": {
+          "name": "socialLinks",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "NavMenuSocialLinks"
+          },
+          "table": {
+            "type": {
+              "summary": "NavMenuSocialLinks"
+            }
+          }
+        },
+        "avatarName": {
+          "name": "avatarName",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "syncStatus": {
+          "name": "syncStatus",
+          "description": "Shows where the data is synced; opens the sync settings when pressed.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "SyncStatusCardProps"
+          },
+          "table": {
+            "type": {
+              "summary": "SyncStatusCardProps"
+            }
+          }
+        },
+        "activeTab": {
+          "name": "activeTab",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"home\""
+            }
+          }
+        },
+        "onTabChange": {
+          "name": "onTabChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(id: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(id: string) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}
