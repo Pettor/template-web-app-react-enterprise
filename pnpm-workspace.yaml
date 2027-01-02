@@ -102,7 +102,7 @@ catalogs:
     jotai-effect: 2.4.3
     immer: 11.2.15
   validation:
-    '@hookform/resolvers': 7.0.24
+    '@hookform/resolvers': 7.0.29
     zod: 4.6.7
   # Dev tooling (Renovate: `chore(deps)`)
   dev:
