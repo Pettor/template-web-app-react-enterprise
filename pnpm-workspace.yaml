@@ -93,7 +93,7 @@ catalogs:
   ui:
     '@heroui/react': 3.2.9
     '@heroicons/react': 2.2.0
-    '@fontsource/rubik': 5.3.1
+    '@fontsource/rubik': 6.0.0
     framer-motion: 15.0.3
     clsx: 2.1.1
     react-intl: 13.0.0
